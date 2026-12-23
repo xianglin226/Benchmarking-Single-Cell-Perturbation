@@ -93,10 +93,10 @@
       "notes": "",
       "features": "Bulk expression: nearest-neighbor prediction and tensor completion for unmeasured drug–cell-type profiles.",
       "degree": 2,
-      "x": 0.562,
-      "y": 0.77,
-      "lx": 0.562,
-      "ly": 0.782
+      "x": 0.4775,
+      "y": 0.83,
+      "lx": 0.4775,
+      "ly": 0.842
     },
     {
       "id": "scGen",
@@ -493,10 +493,10 @@
       "notes": "Disentangled latent-code generator; no VAE posterior is inferred from the name or decoder alone.",
       "features": "Disentangles known attributes from residual cell variation and generates counterfactuals by changing attribute embeddings.",
       "degree": 0,
-      "x": 0.685,
-      "y": 0.96,
-      "lx": 0.685,
-      "ly": 0.972
+      "x": 0.562,
+      "y": 0.968,
+      "lx": 0.562,
+      "ly": 0.98
     },
     {
       "id": "CODEX",
@@ -520,10 +520,10 @@
       "notes": "",
       "features": "Counterfactual deep learning predicts cancer-cell-line responses to unseen intervention combinations and can incorporate GO priors.",
       "degree": 0,
-      "x": 0.316,
-      "y": 0.833333,
-      "lx": 0.316,
-      "ly": 0.845333
+      "x": 0.193,
+      "y": 0.88,
+      "lx": 0.193,
+      "ly": 0.892
     },
     {
       "id": "cycleCDR",
@@ -580,10 +580,10 @@
       "notes": "",
       "features": "Conditions on compound structure and baseline expression to generate chemical responses at bulk and single-cell resolution.",
       "degree": 0,
-      "x": 0.439,
-      "y": 0.896667,
-      "lx": 0.439,
-      "ly": 0.908667
+      "x": 0.316,
+      "y": 0.924,
+      "lx": 0.316,
+      "ly": 0.936
     },
     {
       "id": "scDisInFact",
@@ -675,10 +675,10 @@
       "notes": "",
       "features": "Decomposes genetic-response prediction into differential-expression detection, change direction, and change magnitude.",
       "degree": 0,
-      "x": 0.07,
-      "y": 0.96,
-      "lx": 0.07,
-      "ly": 0.972
+      "x": 0.931,
+      "y": 0.924,
+      "lx": 0.931,
+      "ly": 0.936
     },
     {
       "id": "TranSiGen",
@@ -890,10 +890,10 @@
       "notes": "Normalizing flow is annotated separately from flow-matching training.",
       "features": "Conditional normalizing flows link perturbation representations to cell-state distributions for unseen chemicals, gene interventions, and coding variants.",
       "degree": 0,
-      "x": 0.931,
-      "y": 0.896667,
-      "lx": 0.931,
-      "ly": 0.908667
+      "x": 0.808,
+      "y": 0.924,
+      "lx": 0.808,
+      "ly": 0.936
     },
     {
       "id": "PRESAGE",
@@ -948,10 +948,10 @@
       "notes": "",
       "features": "Uses LLM-derived gene embeddings and a compressor–generator network to predict unseen genetic perturbation responses.",
       "degree": 0,
-      "x": 0.193,
-      "y": 0.96,
-      "lx": 0.193,
-      "ly": 0.972
+      "x": 0.07,
+      "y": 0.968,
+      "lx": 0.07,
+      "ly": 0.98
     },
     {
       "id": "Squidiff",
@@ -1080,10 +1080,10 @@
       "notes": "",
       "features": "Structural causal modeling over latent gene modules estimates intervention effects conditional on cellular context.",
       "degree": 0,
-      "x": 0.439,
-      "y": 0.833333,
-      "lx": 0.439,
-      "ly": 0.845333
+      "x": 0.316,
+      "y": 0.88,
+      "lx": 0.316,
+      "ly": 0.892
     },
     {
       "id": "CytoWave",
@@ -1149,10 +1149,10 @@
       "notes": "Covariate embeddings plus noise into an MLP trained with the energy score (paper Fig. 1a-b); no shared architecture family.",
       "features": "Learned covariate embeddings plus injected noise feed an MLP that samples single-cell profiles; trained with the energy score and evaluated against replicate reproducibility on Tahoe-100M and a PBMC cytokine atlas.",
       "degree": 0,
-      "x": 0.07,
-      "y": 0.896667,
-      "lx": 0.07,
-      "ly": 0.908667
+      "x": 0.931,
+      "y": 0.88,
+      "lx": 0.931,
+      "ly": 0.892
     },
     {
       "id": "LCD",
@@ -1178,10 +1178,10 @@
       "notes": "Mechanistic latent causal SDE; not assigned to the denoising/masked generative diffusion family.",
       "features": "Latent causal diffusion models gene-regulatory dynamics and unseen perturbation combinations; CLIPR interprets direct causal effects.",
       "degree": 0,
-      "x": 0.193,
-      "y": 0.896667,
-      "lx": 0.193,
-      "ly": 0.908667
+      "x": 0.07,
+      "y": 0.924,
+      "lx": 0.07,
+      "ly": 0.936
     },
     {
       "id": "MultiPert",
@@ -1375,10 +1375,10 @@
       "notes": "LLM agents build drug knowledge capsules consumed by a prior-plus-residual predictor.",
       "features": "Teacher-audited LLM agents build validated drug knowledge capsules; a prior-plus-residual predictor uses them to output expression changes for unseen compounds.",
       "degree": 2,
-      "x": 0.193,
-      "y": 0.77,
-      "lx": 0.193,
-      "ly": 0.782
+      "x": 0.2575,
+      "y": 0.83,
+      "lx": 0.2575,
+      "ly": 0.842
     },
     {
       "id": "PopPert",
@@ -1472,10 +1472,10 @@
       "notes": "Non-LLM kernel transfer of response contrasts anchored on gene means (paper Fig. 1a).",
       "features": "Lightweight, non-LLM method anchors on training gene means and transfers dense response contrasts over a biological knowledge kernel to call DE and direction of change for unseen perturbations.",
       "degree": 2,
-      "x": 0.808,
-      "y": 0.77,
-      "lx": 0.808,
-      "ly": 0.782
+      "x": 0.6975,
+      "y": 0.83,
+      "lx": 0.6975,
+      "ly": 0.842
     },
     {
       "id": "scBalFlow",
@@ -1809,10 +1809,10 @@
       "notes": "Kernel ridge, per-gene ridge and a small neural network; non-generative.",
       "features": "Non-generative kernel ridge, per-gene ridge, and a small neural network compose measured responses for compositional zero-shot prediction added to control expression.",
       "degree": 2,
-      "x": 0.931,
-      "y": 0.77,
-      "lx": 0.931,
-      "ly": 0.782
+      "x": 0.635,
+      "y": 0.775,
+      "lx": 0.635,
+      "ly": 0.787
     },
     {
       "id": "Stack",
@@ -1934,10 +1934,10 @@
       "notes": "",
       "features": "Unifies genetic and chemical molecular representations, then transfers genetic-screen information to chemical phenotype prediction.",
       "degree": 0,
-      "x": 0.562,
-      "y": 0.96,
-      "lx": 0.562,
-      "ly": 0.972
+      "x": 0.439,
+      "y": 0.968,
+      "lx": 0.439,
+      "ly": 0.98
     },
     {
       "id": "X-Cell",
@@ -2034,10 +2034,10 @@
       "notes": "Kernel retrieval with a reduced-rank transfer operator; optional flow head is not annotated as flow matching.",
       "features": "Retrieval instead of pretraining: kernel-weighted responses of related perturbations are moved to the query context by a reduced-rank operator, with optional single-cell flow and count decoders.",
       "degree": 2,
-      "x": 0.07,
-      "y": 0.833333,
-      "lx": 0.07,
-      "ly": 0.845333
+      "x": 0.76,
+      "y": 0.775,
+      "lx": 0.76,
+      "ly": 0.787
     },
     {
       "id": "CellDrift",
@@ -2063,10 +2063,10 @@
       "notes": "",
       "features": "Generalized linear models and functional data analysis identify temporal perturbation-response patterns across cell types.",
       "degree": 0,
-      "x": 0.808,
-      "y": 0.833333,
-      "lx": 0.808,
-      "ly": 0.845333
+      "x": 0.685,
+      "y": 0.88,
+      "lx": 0.685,
+      "ly": 0.892
     },
     {
       "id": "CONCERT",
@@ -2161,10 +2161,10 @@
       "notes": "Multi-paradigm world-model framework; alternatives in the conceptual overview are not assigned as one fixed backbone.",
       "features": "World-model framework for simulating perturbation-induced cellular dynamics; described in a preprint.",
       "degree": 0,
-      "x": 0.193,
-      "y": 0.833333,
-      "lx": 0.193,
-      "ly": 0.845333
+      "x": 0.07,
+      "y": 0.88,
+      "lx": 0.07,
+      "ly": 0.892
     },
     {
       "id": "Celcomen",
@@ -2190,10 +2190,10 @@
       "notes": "",
       "features": "Causal graph modeling separates intra- and inter-cellular regulation to generate counterfactual spatial transcriptomics.",
       "degree": 0,
-      "x": 0.562,
-      "y": 0.833333,
-      "lx": 0.562,
-      "ly": 0.845333
+      "x": 0.439,
+      "y": 0.88,
+      "lx": 0.439,
+      "ly": 0.892
     },
     {
       "id": "RegVelo",
@@ -2252,10 +2252,10 @@
       "notes": "",
       "features": "LLM agent designs genetic perturbation experiments using biological knowledge and observed outcomes; experimental design rather than expression generation.",
       "degree": 2,
-      "x": 0.07,
-      "y": 0.77,
-      "lx": 0.07,
-      "ly": 0.782
+      "x": 0.195,
+      "y": 0.775,
+      "lx": 0.195,
+      "ly": 0.787
     },
     {
       "id": "PDGrapher",
@@ -2310,10 +2310,10 @@
       "notes": "",
       "features": "Combines a tumour cell-state model with reinforcement learning to design sequential drug treatments.",
       "degree": 0,
-      "x": 0.316,
-      "y": 0.96,
-      "lx": 0.316,
-      "ly": 0.972
+      "x": 0.193,
+      "y": 0.968,
+      "lx": 0.193,
+      "ly": 0.98
     },
     {
       "id": "DTD",
@@ -2339,10 +2339,10 @@
       "notes": "",
       "features": "Drug–target–disease association prediction by relational tensor factorization; not a single-cell response generator.",
       "degree": 2,
-      "x": 0.439,
-      "y": 0.77,
-      "lx": 0.439,
-      "ly": 0.782
+      "x": 0.415,
+      "y": 0.775,
+      "lx": 0.415,
+      "ly": 0.787
     },
     {
       "id": "scINSIGHT",
@@ -2368,10 +2368,10 @@
       "notes": "",
       "features": "Matrix factorization separates shared and condition-specific gene programs; an integration/interpretation method, not a response predictor.",
       "degree": 2,
-      "x": 0.685,
-      "y": 0.77,
-      "lx": 0.685,
-      "ly": 0.782
+      "x": 0.54,
+      "y": 0.775,
+      "lx": 0.54,
+      "ly": 0.787
     },
     {
       "id": "CINEMA-OT",
@@ -2456,10 +2456,10 @@
       "notes": "",
       "features": "Uses pharmacogenomic sensitivity signatures and enrichment to estimate drug vulnerability from tumour-cell expression; not transcriptome generation.",
       "degree": 0,
-      "x": 0.931,
-      "y": 0.833333,
-      "lx": 0.931,
-      "ly": 0.845333
+      "x": 0.808,
+      "y": 0.88,
+      "lx": 0.808,
+      "ly": 0.892
     },
     {
       "id": "MOASL",
@@ -2483,10 +2483,10 @@
       "notes": "",
       "features": "Contrastive similarity learning predicts drug mechanisms of action from transcriptomic signatures.",
       "degree": 0,
-      "x": 0.316,
-      "y": 0.896667,
-      "lx": 0.316,
-      "ly": 0.908667
+      "x": 0.193,
+      "y": 0.924,
+      "lx": 0.193,
+      "ly": 0.936
     },
     {
       "id": "sVAE",
@@ -2542,10 +2542,10 @@
       "notes": "",
       "features": "Weakly supervised CNN learns morphological profiles from Cell Painting images; represents observed phenotypes rather than generating responses.",
       "degree": 0,
-      "x": 0.685,
-      "y": 0.833333,
-      "lx": 0.685,
-      "ly": 0.845333
+      "x": 0.562,
+      "y": 0.88,
+      "lx": 0.562,
+      "ly": 0.892
     },
     {
       "id": "DRSPRING",
@@ -2600,10 +2600,10 @@
       "notes": "",
       "features": "Knowledge-graph embedding of perturbation transcriptomics infers compound–protein interactions for target identification and virtual screening.",
       "degree": 0,
-      "x": 0.685,
-      "y": 0.896667,
-      "lx": 0.685,
-      "ly": 0.908667
+      "x": 0.562,
+      "y": 0.924,
+      "lx": 0.562,
+      "ly": 0.936
     },
     {
       "id": "SC-VAE",
@@ -2753,10 +2753,10 @@
       "notes": "Modular analysis toolkit; no single fixed architecture is assigned.",
       "features": "Modular perturbation-analysis toolkit covering datasets, annotations, distances, and statistical analyses; not one predictive model.",
       "degree": 0,
-      "x": 0.808,
-      "y": 0.896667,
-      "lx": 0.808,
-      "ly": 0.908667
+      "x": 0.685,
+      "y": 0.924,
+      "lx": 0.685,
+      "ly": 0.936
     },
     {
       "id": "PS",
@@ -2780,10 +2780,10 @@
       "notes": "",
       "features": "Estimates continuous per-cell perturbation strength from downstream expression changes to resolve heterogeneous responses.",
       "degree": 0,
-      "x": 0.562,
-      "y": 0.896667,
-      "lx": 0.562,
-      "ly": 0.908667
+      "x": 0.439,
+      "y": 0.924,
+      "lx": 0.439,
+      "ly": 0.936
     },
     {
       "id": "scAgents",
@@ -2809,10 +2809,10 @@
       "notes": "",
       "features": "Multi-agent analysis framework generates models and executable workflows for single-cell perturbation tasks; not one fixed predictor.",
       "degree": 2,
-      "x": 0.316,
-      "y": 0.77,
-      "lx": 0.316,
-      "ly": 0.782
+      "x": 0.32,
+      "y": 0.775,
+      "lx": 0.32,
+      "ly": 0.787
     },
     {
       "id": "TRADE",
@@ -2836,10 +2836,10 @@
       "notes": "",
       "features": "Statistical model estimates the distribution and transcriptome-wide impact of differential-expression effects while accounting for estimation error.",
       "degree": 0,
-      "x": 0.439,
-      "y": 0.96,
-      "lx": 0.439,
-      "ly": 0.972
+      "x": 0.316,
+      "y": 0.968,
+      "lx": 0.316,
+      "ly": 0.98
     }
   ],
   "edges": [

@@ -121,12 +121,31 @@ for ci,comp in enumerate(components):
  elif len(comp)>1:others.append(comp)
  else:pass
 # Small components and isolated nodes occupy a separate lower strip, with no invented links.
-bottom=[]
-for comp in others:
- for j,n in enumerate(sorted(comp)):bottom.append((n,ci))
-isolates=sorted(nx.isolates(G));bottom_names=[n for n,_ in bottom]+isolates
-cols=8;rows=max(1,math.ceil(len(bottom_names)/cols))
-for i,n in enumerate(bottom_names):pos[n]=np.array([.07+(i%cols)*.123,.77+(i//cols)*(.19/max(1,rows-1))])
+# Each small component is drawn as its own compact cluster so its edges stay short;
+# isolated methods follow in a grid underneath.
+isolates=sorted(nx.isolates(G))
+others=sorted(others,key=lambda s:(-len(s),sorted(s,key=str.lower)[0].lower()))
+CW,CH,GAP=.13,.055,.05                       # cluster width/height and gap between clusters
+spans=[{2:.13,3:.17}.get(len(c),CW*math.ceil(len(c)/2)) for c in others]
+total=sum(spans)+GAP*max(0,len(spans)-1)
+x=.5-total/2 if others else .07
+for comp,span in zip(others,spans):
+ sub=G.subgraph(comp);k=len(comp)
+ if k==2:
+  a,b=sorted(comp,key=str.lower);local={a:np.array([0,0]),b:np.array([1,0])}
+ elif k==3:
+  # strongest pair on top, third node centred below (short edges, readable labels)
+  a,b=max(sub.edges(data=True),key=lambda e:(e[2]['weight'],e[0],e[1]))[:2]
+  a,b=sorted((a,b),key=str.lower);c=next(n for n in comp if n not in (a,b))
+  local={a:np.array([0,0]),b:np.array([1,0]),c:np.array([.5,1])}
+ else:
+  sp=nx.spring_layout(sub,seed=226,weight='weight');ar=np.array(list(sp.values()))
+  lo,hi=ar.min(0),ar.max(0);local={n:(sp[n]-lo)/np.where(hi-lo>0,hi-lo,1) for n in sp}
+ for n,q in local.items():pos[n]=np.array([x+q[0]*(span-.045),.775+q[1]*CH])
+ x+=span+GAP
+cols=8;y0=.775+(CH+.05 if others else 0);rows=max(1,math.ceil(len(isolates)/cols))
+step=min(.045,(.968-y0)/max(1,rows-1))
+for i,n in enumerate(isolates):pos[n]=np.array([.07+(i%cols)*.123,y0+(i//cols)*step])
 for n in nodes:n['x']=round(float(pos[n['id']][0]),6);n['y']=round(float(pos[n['id']][1]),6)
 # Lightweight deterministic label separation in normalized figure coordinates.
 labelpos={n:pos[n].copy()+np.array([0,.012]) for n in G}
