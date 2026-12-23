@@ -1,11 +1,11 @@
 {
-  "created_on": "2026-11-04",
-  "input_commit": "43aaa321771be60a986eaff312504b41bd1fc60c",
-  "nodes": 77,
-  "edges": 429,
-  "backbone_edges": 366,
-  "module_only_edges": 63,
-  "connected_components": 23,
+  "created_on": "2026-12-23",
+  "input_commit": "5ca2bd03b76ba9b9a6c109ab43bbadc4aad5b074",
+  "nodes": 89,
+  "edges": 564,
+  "backbone_edges": 486,
+  "module_only_edges": 78,
+  "connected_components": 25,
   "isolates": [
     "AlphaCell",
     "CODEX",
@@ -14,6 +14,7 @@
     "Cell Painting CNN",
     "CellDrift",
     "DREEP",
+    "GENESIS",
     "LCD",
     "MOASL",
     "PRnet",
@@ -28,7 +29,7 @@
     "UniPert-G2CP",
     "biolord"
   ],
-  "scope": "77 methods in root README model tables; scFM and benchmark rows excluded",
+  "scope": "89 methods in root README model tables; scFM and benchmark rows excluded",
   "score": "Weighted Jaccard over curated architecture tags; family weights 3, autoencoder/diffusion parent 1, regulatory/factorization families 2, modules/details 1. Edges require at least one shared eligible family/module.",
   "interpretation": "Annotation-derived structural similarity, not measured functional similarity, performance, inheritance, or publication chronology."
 }

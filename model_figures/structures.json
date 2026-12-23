@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-03",
+  "checked_on": "2026-12-23",
   "models": [
     {
       "name": "Hodos et al.",
@@ -70,11 +70,11 @@
       "name": "scPreGAN",
       "model_structure": "Autoencoder + GAN",
       "table": "README.md",
-      "figure_file": null,
-      "figure_number": null,
+      "figure_file": "scPreGAN_Figure1.png",
+      "figure_number": 1,
       "paper_url": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
-      "figure_source_url": null,
-      "note": "截至本次收集，出版商/论文网站限制下载；未获得可核验的公开图像文件。",
+      "figure_source_url": "https://academic.oup.com/view-large/figure/401867498/btac357f1.tif",
+      "note": "Bioinformatics 文章页 Figure 1 大图，经浏览器打开后截图。",
       "evidence_urls": [
         "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485"
       ]
@@ -775,11 +775,11 @@
       "name": "DTD",
       "model_structure": "Tensor factorization",
       "table": "README.md",
-      "figure_file": null,
-      "figure_number": null,
+      "figure_file": "DTD_Figure1.png",
+      "figure_number": 1,
       "paper_url": "https://dl.acm.org/doi/abs/10.1145/3308558.3313476",
-      "figure_source_url": null,
-      "note": "截至本次收集，出版商/论文网站限制下载；未获得可核验的公开图像文件。",
+      "figure_source_url": "https://dl.acm.org/cms/attachment/html/10.1145/3308558.3313476/assets/html/images/www19-83-fig1.jpg",
+      "note": "ACM 开放获取全文页（CC BY）的 Figure 1，经浏览器打开原图后截图。",
       "evidence_urls": [
         "https://dl.acm.org/doi/abs/10.1145/3308558.3313476"
       ]
@@ -1303,6 +1303,305 @@
       "note": "",
       "evidence_urls": [
         "https://www.nature.com/articles/s41467-023-35923-4"
+      ]
+    },
+    {
+      "name": "Bison",
+      "model_structure": "Masked diffusion LM + FSQ autoencoder",
+      "table": "README.md",
+      "figure_file": "Bison_Architecture_Figure4.png",
+      "figure_number": 4,
+      "paper_url": "https://arxiv.org/abs/2609.32467",
+      "figure_source_url": "https://arxiv.org/pdf/2609.32467",
+      "note": "Figure 1 为任务示意；另附 Figure 4 模型结构图（PDF 渲染裁剪）。",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.32467"
+      ]
+    },
+    {
+      "name": "CytoWave",
+      "model_structure": "Transformer encoder + query decoder",
+      "table": "README.md",
+      "figure_file": "CytoWave_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://arxiv.org/abs/2611.02311",
+      "figure_source_url": "https://arxiv.org/html/2611.02311v1/overall_pipeline.png",
+      "note": "",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.02311"
+      ]
+    },
+    {
+      "name": "GENESIS",
+      "model_structure": "Noise-conditioned MLP (energy score)",
+      "table": "README.md",
+      "figure_file": "GENESIS_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.64898/2026.10.30.763081",
+      "figure_source_url": "https://www.biorxiv.org/content/10.64898/2026.10.30.763081v1.full.pdf",
+      "note": "bioRxiv v1 PDF 渲染裁剪（Fig. 1a–d）。",
+      "evidence_urls": [
+        "https://doi.org/10.64898/2026.10.30.763081"
+      ]
+    },
+    {
+      "name": "OCCAM",
+      "model_structure": "MLP autoencoder + FiLM",
+      "table": "README.md",
+      "figure_file": "OCCAM_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://arxiv.org/abs/2611.21959",
+      "figure_source_url": "https://arxiv.org/html/2611.21959v1/occam-architecture-revised.png",
+      "note": "",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.21959"
+      ]
+    },
+    {
+      "name": "PerturbScope",
+      "model_structure": "Multi-agent LLM + residual predictor",
+      "table": "README.md",
+      "figure_file": "PerturbScope_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://arxiv.org/abs/2612.15571",
+      "figure_source_url": "https://arxiv.org/html/2612.15571v1/figure1.png",
+      "note": "Figure 1 为概览图，含方法与结果。",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.15571"
+      ]
+    },
+    {
+      "name": "RELAY",
+      "model_structure": "Knowledge-kernel transfer",
+      "table": "README.md",
+      "figure_file": "RELAY_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://arxiv.org/abs/2611.37414",
+      "figure_source_url": "https://arxiv.org/html/2611.37414v1/teaser.png",
+      "note": "Figure 1a 为方法对比示意图。",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.37414"
+      ]
+    },
+    {
+      "name": "scBIG",
+      "model_structure": "Flow matching",
+      "table": "README.md",
+      "figure_file": "scBIG_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://proceedings.mlr.press/v306/ruan26b.html",
+      "figure_source_url": "https://arxiv.org/html/2602.04901v2/head.png",
+      "note": "图像取自作者 arXiv 版本 (2602.04901v2)；Figure 1 为概念与结果概览。",
+      "evidence_urls": [
+        "https://proceedings.mlr.press/v306/ruan26b.html"
+      ]
+    },
+    {
+      "name": "scBIG++",
+      "model_structure": "Flow matching + set encoder",
+      "table": "README.md",
+      "figure_file": "scBIGpp_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://arxiv.org/abs/2611.11217",
+      "figure_source_url": "https://arxiv.org/html/2611.11217v1/head1.png",
+      "note": "文件名用 scBIGpp 代替 scBIG++。",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.11217"
+      ]
+    },
+    {
+      "name": "scDEBART",
+      "model_structure": "Transformer encoder–decoder (BART)",
+      "table": "README.md",
+      "figure_file": "scDEBART_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://proceedings.mlr.press/v306/sung26a.html",
+      "figure_source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sung26a/sung26a.pdf",
+      "note": "PMLR PDF 渲染裁剪；图注写明 BART encoder–decoder。",
+      "evidence_urls": [
+        "https://proceedings.mlr.press/v306/sung26a.html"
+      ]
+    },
+    {
+      "name": "scDisentangle",
+      "model_structure": "Autoencoder + sequential disentangled latents",
+      "table": "README.md",
+      "figure_file": "scDisentangle_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.64898/2026.11.04.764292",
+      "figure_source_url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764292v1.full.pdf",
+      "note": "bioRxiv v1 PDF 渲染裁剪（图在文末）。",
+      "evidence_urls": [
+        "https://doi.org/10.64898/2026.11.04.764292"
+      ]
+    },
+    {
+      "name": "Small-model zero-shot",
+      "model_structure": "Kernel ridge + small NN",
+      "table": "README.md",
+      "figure_file": "Small-model_zero-shot_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://arxiv.org/abs/2612.12026",
+      "figure_source_url": "https://arxiv.org/pdf/2612.12026",
+      "note": "PDF 渲染裁剪。",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.12026"
+      ]
+    },
+    {
+      "name": "Zo-1",
+      "model_structure": "Kernel retrieval + flow head",
+      "table": "README.md",
+      "figure_file": null,
+      "figure_number": null,
+      "paper_url": "https://arxiv.org/abs/2612.04139",
+      "figure_source_url": null,
+      "note": "Figure 1 为结果 PCA 图，非方法结构图，未收录。",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.04139"
+      ]
+    },
+    {
+      "name": "CellNet",
+      "model_structure": "ViT encoder (JEPA)",
+      "table": "scFM/README.md",
+      "figure_file": "CellNet_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://arxiv.org/abs/2610.21943",
+      "figure_source_url": "https://arxiv.org/html/2610.21943v2/Fig1.png",
+      "note": "",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2610.21943"
+      ]
+    },
+    {
+      "name": "scTAT",
+      "model_structure": "Gene-group tokenizer",
+      "table": "scFM/README.md",
+      "figure_file": "scTAT_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://arxiv.org/abs/2611.05410",
+      "figure_source_url": "https://arxiv.org/html/2611.05410v2/Teaser_efficiency_v15.png",
+      "note": "Figure 1 为 tokenizer 概念图。",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.05410"
+      ]
+    },
+    {
+      "name": "C2S-Scale",
+      "model_structure": "Autoregressive language model",
+      "table": "scFM/README.md",
+      "figure_file": "C2S-Scale_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.1101/2025.04.14.648850",
+      "figure_source_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v4.full.pdf",
+      "note": "bioRxiv v4 PDF 渲染裁剪（图位于文末）。",
+      "evidence_urls": [
+        "https://doi.org/10.1101/2025.04.14.648850"
+      ]
+    },
+    {
+      "name": "scPRINT",
+      "model_structure": "Bidirectional transformer",
+      "table": "scFM/README.md",
+      "figure_file": "scPRINT_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.1038/s41467-025-58699-1",
+      "figure_source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-025-58699-1/MediaObjects/41467_2025_58699_Fig1_HTML.png",
+      "note": "",
+      "evidence_urls": [
+        "https://doi.org/10.1038/s41467-025-58699-1"
+      ]
+    },
+    {
+      "name": "scPRINT-2",
+      "model_structure": "Cell-level transformer",
+      "table": "scFM/README.md",
+      "figure_file": "scPRINT-2_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.64898/2025.12.11.693702",
+      "figure_source_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v3.full.pdf",
+      "note": "bioRxiv v3 PDF 渲染裁剪。",
+      "evidence_urls": [
+        "https://doi.org/10.64898/2025.12.11.693702"
+      ]
+    },
+    {
+      "name": "Tahoe-x1",
+      "model_structure": "Masked transformer + dual decoders",
+      "table": "scFM/README.md",
+      "figure_file": "Tahoe-x1_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.1101/2025.10.23.683759",
+      "figure_source_url": "https://www.biorxiv.org/content/10.1101/2025.10.23.683759v1.full.pdf",
+      "note": "bioRxiv v1 PDF 渲染裁剪。",
+      "evidence_urls": [
+        "https://doi.org/10.1101/2025.10.23.683759"
+      ]
+    },
+    {
+      "name": "CAPTAIN",
+      "model_structure": "Dual transformers + cross-modal fusion",
+      "table": "scFM/README.md",
+      "figure_file": "CAPTAIN_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.1038/s41467-026-72882-y",
+      "figure_source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-72882-y/MediaObjects/41467_2026_72882_Fig1_HTML.png",
+      "note": "",
+      "evidence_urls": [
+        "https://doi.org/10.1038/s41467-026-72882-y"
+      ]
+    },
+    {
+      "name": "CellVQ",
+      "model_structure": "Transformer encoder–decoder + VQ",
+      "table": "scFM/README.md",
+      "figure_file": "CellVQ_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.1038/s41467-026-70071-5",
+      "figure_source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-70071-5/MediaObjects/41467_2026_70071_Fig1_HTML.png",
+      "note": "",
+      "evidence_urls": [
+        "https://doi.org/10.1038/s41467-026-70071-5"
+      ]
+    },
+    {
+      "name": "RegFormer",
+      "model_structure": "Mamba state-space model",
+      "table": "scFM/README.md",
+      "figure_file": "RegFormer_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.1038/s41467-026-72198-x",
+      "figure_source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-72198-x/MediaObjects/41467_2026_72198_Fig1_HTML.png",
+      "note": "",
+      "evidence_urls": [
+        "https://doi.org/10.1038/s41467-026-72198-x"
+      ]
+    },
+    {
+      "name": "scLong",
+      "model_structure": "Performer + GCN gene encoder",
+      "table": "scFM/README.md",
+      "figure_file": "scLong_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.1038/s41467-026-69102-y",
+      "figure_source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-69102-y/MediaObjects/41467_2026_69102_Fig1_HTML.png",
+      "note": "",
+      "evidence_urls": [
+        "https://doi.org/10.1038/s41467-026-69102-y"
+      ]
+    },
+    {
+      "name": "TranscriptFormer",
+      "model_structure": "Autoregressive transformer + ESM-2",
+      "table": "scFM/README.md",
+      "figure_file": "TranscriptFormer_Figure1.png",
+      "figure_number": 1,
+      "paper_url": "https://doi.org/10.1126/science.aec8514",
+      "figure_source_url": "https://raw.githubusercontent.com/czi-ai/transcriptformer/main/assets/model_overview.png",
+      "note": "Science 版受付费墙限制；使用作者官方仓库 (czi-ai/transcriptformer) 的模型总览图，内容对应论文 Figure 1 概览。",
+      "evidence_urls": [
+        "https://doi.org/10.1126/science.aec8514"
       ]
     }
   ]

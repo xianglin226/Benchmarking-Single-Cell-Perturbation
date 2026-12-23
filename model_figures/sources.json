@@ -1,14 +1,13 @@
 {
-  "collection_date": "2026-11-03",
+  "collection_date": "2026-12-23",
   "scope": "Pertogether 的 perturbation 与 scFM/related 两个模型表；不包含独立 benchmark study 行。",
-  "total_models": 100,
-  "models_with_figure1": 96,
-  "image_count": 104,
+  "total_models": 123,
+  "models_with_figure1": 120,
+  "image_count": 129,
   "missing_models": [
-    "DTD",
-    "scPreGAN",
-    "scAgents",
-    "CSTATE"
+    "CSTATE",
+    "Zo-1",
+    "scAgents"
   ],
   "models": [
     {
@@ -88,9 +87,23 @@
       "venue": "The Web Conference 2019",
       "title": "Modeling Relational Drug-Target-Disease Interactions via Tensor Factorization with Multiple Web Sources",
       "paper_url": "https://dl.acm.org/doi/abs/10.1145/3308558.3313476",
-      "status": "unavailable",
-      "note": "截至本次收集，出版商/论文网站限制下载；未获得可核验的公开图像文件。",
-      "images": []
+      "status": "downloaded",
+      "note": "ACM 开放获取全文页（CC BY）的 Figure 1，经浏览器打开原图后截图。",
+      "images": [
+        {
+          "file": "DTD_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "browser_screenshot",
+          "source_url": "https://dl.acm.org/cms/attachment/html/10.1145/3308558.3313476/assets/html/images/www19-83-fig1.jpg",
+          "dimensions": [
+            1456,
+            839
+          ],
+          "sha256": "336bf004828b7a9cc0b89e4117349fc202de462312b379541a1a4e20e6ab1ba2",
+          "visual_review": "checked"
+        }
+      ]
     },
     {
       "name": "CellBox",
@@ -206,9 +219,23 @@
       "venue": "Bioinformatics",
       "title": "scPreGAN, a deep generative model for predicting the response of single-cell expression to perturbation",
       "paper_url": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
-      "status": "unavailable",
-      "note": "截至本次收集，出版商/论文网站限制下载；未获得可核验的公开图像文件。",
-      "images": []
+      "status": "downloaded",
+      "note": "Bioinformatics 文章页 Figure 1 大图，经浏览器打开后截图。",
+      "images": [
+        {
+          "file": "scPreGAN_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "browser_screenshot",
+          "source_url": "https://academic.oup.com/view-large/figure/401867498/btac357f1.tif",
+          "dimensions": [
+            1159,
+            744
+          ],
+          "sha256": "074970b1c6b24163318657f406f4bef1f5a081cdd6c172f1d9f986f940a18b72",
+          "visual_review": "checked"
+        }
+      ]
     },
     {
       "name": "chemCPA",
@@ -2765,6 +2792,643 @@
           "method": "publisher_image",
           "sha256": "0499ca14f3f53a38b3c3fdeaa4875e05cfc838f261e6126a5cd0e8fa6ae11328",
           "role": "Figure 1",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "Bison",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "title": "Bison: Cross-Dataset Learning for Unseen-Compound Perturbation Prediction",
+      "paper_url": "https://arxiv.org/abs/2609.32467",
+      "status": "downloaded",
+      "note": "Figure 1 为任务示意；另附 Figure 4 模型结构图（PDF 渲染裁剪）。",
+      "images": [
+        {
+          "file": "Bison_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "rendered_pdf_crop",
+          "source_url": "https://arxiv.org/pdf/2609.32467",
+          "pdf_page": 2,
+          "pdf_crop_box": [
+            0.16,
+            0.09,
+            0.84,
+            0.282
+          ],
+          "dimensions": [
+            1248,
+            456
+          ],
+          "sha256": "8a0048151fe21b88ea02041aedc5b1696bd7f31dc5a9c9da7341feef4345fd55",
+          "visual_review": "checked"
+        },
+        {
+          "file": "Bison_Architecture_Figure4.png",
+          "figure_number": 4,
+          "role": "Architecture figure",
+          "method": "rendered_pdf_crop",
+          "source_url": "https://arxiv.org/pdf/2609.32467",
+          "pdf_page": 5,
+          "pdf_crop_box": [
+            0.17,
+            0.09,
+            0.83,
+            0.41
+          ],
+          "dimensions": [
+            1211,
+            760
+          ],
+          "sha256": "a528b74f6d8356b0c0f20bc7bd3eea0022d3a5de0436c22a7e56510a32c05c6e",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "CytoWave",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "NeurIPS 2026",
+      "title": "CytoWave: Perturbation-Centric Pretraining for Single-Cell Response Prediction",
+      "paper_url": "https://arxiv.org/abs/2611.02311",
+      "status": "downloaded",
+      "note": "",
+      "images": [
+        {
+          "file": "CytoWave_Figure1.png",
+          "figure_number": 1,
+          "source_url": "https://arxiv.org/html/2611.02311v1/overall_pipeline.png",
+          "dimensions": [
+            1053,
+            665
+          ],
+          "method": "arxiv_html_image",
+          "sha256": "384d26d9c3b8fcf6b0bad8302ba96256ccefa84da80c0e9a683a9de29c871ce4",
+          "role": "Figure 1",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "GENESIS",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "bioRxiv preprint",
+      "title": "Single-cell perturbation prediction near experimental reproducibility with GENESIS",
+      "paper_url": "https://doi.org/10.64898/2026.10.30.763081",
+      "status": "downloaded",
+      "note": "bioRxiv v1 PDF 渲染裁剪（Fig. 1a–d）。",
+      "images": [
+        {
+          "file": "GENESIS_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "rendered_pdf_crop",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.30.763081v1.full.pdf",
+          "pdf_page": 4,
+          "pdf_crop_box": [
+            0.13,
+            0.125,
+            0.87,
+            0.4
+          ],
+          "dimensions": [
+            1321,
+            694
+          ],
+          "sha256": "8c0cbae288302a959be806b53d919b04fd4d5d03e753072886475e87e6b51889",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "OCCAM",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "title": "OCCAM: Improved Single-Cell Representation Learning and Perturbation Effect Prediction",
+      "paper_url": "https://arxiv.org/abs/2611.21959",
+      "status": "downloaded",
+      "note": "",
+      "images": [
+        {
+          "file": "OCCAM_Figure1.png",
+          "figure_number": 1,
+          "source_url": "https://arxiv.org/html/2611.21959v1/occam-architecture-revised.png",
+          "dimensions": [
+            2040,
+            1148
+          ],
+          "method": "arxiv_html_image",
+          "sha256": "95a534507cb6e191c3aca530b19da5133eab96f0b82bded587f4d7a76e5a9472",
+          "role": "Figure 1",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "PerturbScope",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "title": "PerturbScope: A Teacher-Audited Multi-Agent System for Single-Cell Perturbation Prediction",
+      "paper_url": "https://arxiv.org/abs/2612.15571",
+      "status": "downloaded",
+      "note": "Figure 1 为概览图，含方法与结果。",
+      "images": [
+        {
+          "file": "PerturbScope_Figure1.png",
+          "figure_number": 1,
+          "source_url": "https://arxiv.org/html/2612.15571v1/figure1.png",
+          "dimensions": [
+            1600,
+            900
+          ],
+          "method": "arxiv_html_image",
+          "sha256": "39080ee4fcb53848b1100753e63bad8d7d45ae845b0ea96171b8b3881403cef5",
+          "role": "Figure 1",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "RELAY",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "title": "Transferring Dense Response Contrasts to Distinguish Unseen Perturbations",
+      "paper_url": "https://arxiv.org/abs/2611.37414",
+      "status": "downloaded",
+      "note": "Figure 1a 为方法对比示意图。",
+      "images": [
+        {
+          "file": "RELAY_Figure1.png",
+          "figure_number": 1,
+          "source_url": "https://arxiv.org/html/2611.37414v1/teaser.png",
+          "dimensions": [
+            642,
+            517
+          ],
+          "method": "arxiv_html_image",
+          "sha256": "1a00cb71777996281fe98dc90a1e8f8c49be379fa94821bd116cee9bbb188724",
+          "role": "Figure 1",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "scBIG",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "ICML 2026",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Single-Cell Gene Perturbation Prediction",
+      "paper_url": "https://proceedings.mlr.press/v306/ruan26b.html",
+      "status": "downloaded",
+      "note": "图像取自作者 arXiv 版本 (2602.04901v2)；Figure 1 为概念与结果概览。",
+      "images": [
+        {
+          "file": "scBIG_Figure1.png",
+          "figure_number": 1,
+          "source_url": "https://arxiv.org/html/2602.04901v2/head.png",
+          "dimensions": [
+            940,
+            548
+          ],
+          "method": "arxiv_html_image",
+          "sha256": "e26f3b80fbbd169a460d5bb6a4a0d6972b4e38b73fa7609bd1ce711d428c213b",
+          "role": "Figure 1",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "scBIG++",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "title": "scBIG++: Learning Across Genes and Cells to Predict Single-Cell Perturbation Responses",
+      "paper_url": "https://arxiv.org/abs/2611.11217",
+      "status": "downloaded",
+      "note": "文件名用 scBIGpp 代替 scBIG++。",
+      "images": [
+        {
+          "file": "scBIGpp_Figure1.png",
+          "figure_number": 1,
+          "source_url": "https://arxiv.org/html/2611.11217v1/head1.png",
+          "dimensions": [
+            2041,
+            848
+          ],
+          "method": "arxiv_html_image",
+          "sha256": "9093161517d3c2ee90a1fd01e97ba4f70a9d282769b05ba54d0d3a355c2aaa1a",
+          "role": "Figure 1",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "scDEBART",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "ICML 2026",
+      "title": "scDEBART: Predicting in silico Single-Cell Perturbation Responses via Large-Scale Differential Expression Learning",
+      "paper_url": "https://proceedings.mlr.press/v306/sung26a.html",
+      "status": "downloaded",
+      "note": "PMLR PDF 渲染裁剪；图注写明 BART encoder–decoder。",
+      "images": [
+        {
+          "file": "scDEBART_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "rendered_pdf_crop",
+          "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sung26a/sung26a.pdf",
+          "pdf_page": 4,
+          "pdf_crop_box": [
+            0.1,
+            0.09,
+            0.9,
+            0.335
+          ],
+          "dimensions": [
+            1468,
+            582
+          ],
+          "sha256": "f5d006448423006cc0685858fa1e40c9188bb01fea5cfa8fd5d44cbc4748c08f",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "scDisentangle",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "bioRxiv preprint",
+      "title": "scDisentangle: sequential disentanglement for single-cell perturbation response prediction",
+      "paper_url": "https://doi.org/10.64898/2026.11.04.764292",
+      "status": "downloaded",
+      "note": "bioRxiv v1 PDF 渲染裁剪（图在文末）。",
+      "images": [
+        {
+          "file": "scDisentangle_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "rendered_pdf_crop",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764292v1.full.pdf",
+          "pdf_page": 28,
+          "pdf_crop_box": [
+            0.13,
+            0.145,
+            0.885,
+            0.665
+          ],
+          "dimensions": [
+            1349,
+            1313
+          ],
+          "sha256": "4f1132e948762bb2f761cd5b2e12033015d882832a4ae8c2e1f7f81e7df96be9",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "Small-model zero-shot",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "arXiv preprint (AAAI-27 extended version)",
+      "title": "A Small-Model Approach to Zero-Shot Perturbation Response Prediction",
+      "paper_url": "https://arxiv.org/abs/2612.12026",
+      "status": "downloaded",
+      "note": "PDF 渲染裁剪。",
+      "images": [
+        {
+          "file": "Small-model_zero-shot_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "rendered_pdf_crop",
+          "source_url": "https://arxiv.org/pdf/2612.12026",
+          "pdf_page": 5,
+          "pdf_crop_box": [
+            0.07,
+            0.06,
+            0.93,
+            0.357
+          ],
+          "dimensions": [
+            1578,
+            705
+          ],
+          "sha256": "ded156ece3e926e9fb7b5e7f47737e85d910fb1d9d19b63221043d8592f045fe",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "Zo-1",
+      "group": "perturbation",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "title": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+      "paper_url": "https://arxiv.org/abs/2612.04139",
+      "status": "unavailable",
+      "note": "Figure 1 为结果 PCA 图，非方法结构图，未收录。",
+      "images": []
+    },
+    {
+      "name": "CellNet",
+      "group": "scFM",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "title": "Panoramic modelling of single-cell transcriptomes at scale with CellNet",
+      "paper_url": "https://arxiv.org/abs/2610.21943",
+      "status": "downloaded",
+      "note": "",
+      "images": [
+        {
+          "file": "CellNet_Figure1.png",
+          "figure_number": 1,
+          "source_url": "https://arxiv.org/html/2610.21943v2/Fig1.png",
+          "dimensions": [
+            1568,
+            1568
+          ],
+          "method": "arxiv_html_image",
+          "sha256": "95afefbab71ea59852a228953f33b4e9b5544e1dba7f05a4db1a1c4c05442098",
+          "role": "Figure 1",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "scTAT",
+      "group": "scFM",
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "title": "Rethinking One Gene, One Token: Transcriptome-Aware Tokenization for Single-Cell Foundation Models",
+      "paper_url": "https://arxiv.org/abs/2611.05410",
+      "status": "downloaded",
+      "note": "Figure 1 为 tokenizer 概念图。",
+      "images": [
+        {
+          "file": "scTAT_Figure1.png",
+          "figure_number": 1,
+          "source_url": "https://arxiv.org/html/2611.05410v2/Teaser_efficiency_v15.png",
+          "dimensions": [
+            1061,
+            879
+          ],
+          "method": "arxiv_html_image",
+          "sha256": "742c1db55c97f3e7b7f177fc5b4429e1386b076fae59dcdffac47b97e749246b",
+          "role": "Figure 1",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "C2S-Scale",
+      "group": "scFM",
+      "year": 2025,
+      "venue": "bioRxiv preprint",
+      "title": "Scaling Large Language Models for Next-Generation Single-Cell Analysis",
+      "paper_url": "https://doi.org/10.1101/2025.04.14.648850",
+      "status": "downloaded",
+      "note": "bioRxiv v4 PDF 渲染裁剪（图位于文末）。",
+      "images": [
+        {
+          "file": "C2S-Scale_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "rendered_pdf_crop",
+          "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850v4.full.pdf",
+          "pdf_page": 29,
+          "pdf_crop_box": [
+            0.12,
+            0.095,
+            0.9,
+            0.735
+          ],
+          "dimensions": [
+            1432,
+            1520
+          ],
+          "sha256": "567b5e1a6a1e4d3b99635bac064fd87f8d7e69fd223d245f60e2be5ad1adf093",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "scPRINT",
+      "group": "scFM",
+      "year": 2025,
+      "venue": "Nature Communications",
+      "title": "scPRINT: pre-training on 50 million cells allows robust gene network predictions",
+      "paper_url": "https://doi.org/10.1038/s41467-025-58699-1",
+      "status": "downloaded",
+      "note": "",
+      "images": [
+        {
+          "file": "scPRINT_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "publisher_image",
+          "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-025-58699-1/MediaObjects/41467_2025_58699_Fig1_HTML.png",
+          "dimensions": [
+            2050,
+            1424
+          ],
+          "sha256": "baac6a1737dbaa07fc35a47d6e595e5e0a82302599a474508ba34811a3e4921a",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "scPRINT-2",
+      "group": "scFM",
+      "year": 2025,
+      "venue": "bioRxiv preprint",
+      "title": "scPRINT-2: Towards the next-generation of cell foundation models and benchmarks",
+      "paper_url": "https://doi.org/10.64898/2025.12.11.693702",
+      "status": "downloaded",
+      "note": "bioRxiv v3 PDF 渲染裁剪。",
+      "images": [
+        {
+          "file": "scPRINT-2_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "rendered_pdf_crop",
+          "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693702v3.full.pdf",
+          "pdf_page": 4,
+          "pdf_crop_box": [
+            0.12,
+            0.105,
+            0.88,
+            0.665
+          ],
+          "dimensions": [
+            1395,
+            1330
+          ],
+          "sha256": "078ec754812440f1b8b5096420a508957e8e815e2947218cd9faead447497469",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "Tahoe-x1",
+      "group": "scFM",
+      "year": 2025,
+      "venue": "bioRxiv preprint",
+      "title": "Tahoe-x1: Scaling Perturbation-Trained Single-Cell Foundation Models to 3 Billion Parameters",
+      "paper_url": "https://doi.org/10.1101/2025.10.23.683759",
+      "status": "downloaded",
+      "note": "bioRxiv v1 PDF 渲染裁剪。",
+      "images": [
+        {
+          "file": "Tahoe-x1_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "rendered_pdf_crop",
+          "source_url": "https://www.biorxiv.org/content/10.1101/2025.10.23.683759v1.full.pdf",
+          "pdf_page": 3,
+          "pdf_crop_box": [
+            0.17,
+            0.425,
+            0.84,
+            0.73
+          ],
+          "dimensions": [
+            1196,
+            770
+          ],
+          "sha256": "2026814284bd1422896f1c4a642d5d757cd961679005bfffb62ee2d8d273560d",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "CAPTAIN",
+      "group": "scFM",
+      "year": 2026,
+      "venue": "Nature Communications",
+      "title": "CAPTAIN: a multimodal foundation model pretrained on co-assayed single-cell RNA and protein",
+      "paper_url": "https://doi.org/10.1038/s41467-026-72882-y",
+      "status": "downloaded",
+      "note": "",
+      "images": [
+        {
+          "file": "CAPTAIN_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "publisher_image",
+          "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-72882-y/MediaObjects/41467_2026_72882_Fig1_HTML.png",
+          "dimensions": [
+            1999,
+            2471
+          ],
+          "sha256": "568a2ef6179cf7c5efd4e1b328c1b672a177960bce6f01e026085a06cc41173a",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "CellVQ",
+      "group": "scFM",
+      "year": 2026,
+      "venue": "Nature Communications",
+      "title": "Illuminating cell states by a comprehensive and interpretable single cell foundation model",
+      "paper_url": "https://doi.org/10.1038/s41467-026-70071-5",
+      "status": "downloaded",
+      "note": "",
+      "images": [
+        {
+          "file": "CellVQ_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "publisher_image",
+          "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-70071-5/MediaObjects/41467_2026_70071_Fig1_HTML.png",
+          "dimensions": [
+            2000,
+            2444
+          ],
+          "sha256": "d930f704489b029446b6f20c8a61fcabe8b6fbba30e8790c86abf981bd3bd808",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "RegFormer",
+      "group": "scFM",
+      "year": 2026,
+      "venue": "Nature Communications",
+      "title": "RegFormer: a single-cell foundation model powered by gene regulatory hierarchies",
+      "paper_url": "https://doi.org/10.1038/s41467-026-72198-x",
+      "status": "downloaded",
+      "note": "",
+      "images": [
+        {
+          "file": "RegFormer_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "publisher_image",
+          "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-72198-x/MediaObjects/41467_2026_72198_Fig1_HTML.png",
+          "dimensions": [
+            2000,
+            2433
+          ],
+          "sha256": "7893ed4c77d055932bedb10a3d7f69736505226e69f9b2ea4b61cf107e46801b",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "scLong",
+      "group": "scFM",
+      "year": 2026,
+      "venue": "Nature Communications",
+      "title": "scLong: a billion-parameter foundation model for capturing long-range gene context in single-cell transcriptomics",
+      "paper_url": "https://doi.org/10.1038/s41467-026-69102-y",
+      "status": "downloaded",
+      "note": "",
+      "images": [
+        {
+          "file": "scLong_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "publisher_image",
+          "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-026-69102-y/MediaObjects/41467_2026_69102_Fig1_HTML.png",
+          "dimensions": [
+            2000,
+            1760
+          ],
+          "sha256": "fd39d13869ff9429a175a8cd4f98f237c00ba7ec25aac35f56c2d4006e4825e0",
+          "visual_review": "checked"
+        }
+      ]
+    },
+    {
+      "name": "TranscriptFormer",
+      "group": "scFM",
+      "year": 2026,
+      "venue": "Science",
+      "title": "TranscriptFormer: A generative cell atlas across 1.5 billion years of evolution",
+      "paper_url": "https://doi.org/10.1126/science.aec8514",
+      "status": "downloaded",
+      "note": "Science 版受付费墙限制；使用作者官方仓库 (czi-ai/transcriptformer) 的模型总览图，内容对应论文 Figure 1 概览。",
+      "images": [
+        {
+          "file": "TranscriptFormer_Figure1.png",
+          "figure_number": 1,
+          "role": "Figure 1",
+          "method": "author_repository_image",
+          "source_url": "https://raw.githubusercontent.com/czi-ai/transcriptformer/main/assets/model_overview.png",
+          "dimensions": [
+            3600,
+            3600
+          ],
+          "sha256": "545242deb47d9df633d38f639c8c7c4d23462b941888e5c243aeb1ab41b4c178",
           "visual_review": "checked"
         }
       ]
