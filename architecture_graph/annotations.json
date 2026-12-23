@@ -75,5 +75,17 @@
  "Pertpy": [],
  "PS": ["constrained_regression"],
  "scAgents": ["llm_agent", "multi_agent_roles"],
- "TRADE": ["effect_distribution_model"]
+ "TRADE": ["effect_distribution_model"],
+ "Bison": ["masked_diffusion", "transformer", "autoencoder", "fsq_codes", "shared_gene_encoder", "cross_dataset_training"],
+ "CytoWave": ["transformer", "masked_pretraining", "query_decoder", "latent_shift", "contrastive_alignment"],
+ "GENESIS": ["energy_score_generator", "noise_conditioned_mlp", "conditional_generation"],
+ "OCCAM": ["autoencoder", "denoising_pretraining", "film_conditioning", "latent_shift"],
+ "PerturbScope": ["llm_agent", "knowledge_capsules", "residual_predictor"],
+ "RELAY": ["kernel_transfer", "knowledge_kernel", "gene_mean_anchor"],
+ "scBIG": ["flow_matching", "gene_module_encoder", "gene_relation_clustering"],
+ "scBIG++": ["flow_matching", "gene_module_encoder", "gene_relation_clustering", "set_aggregation", "population_distribution_state"],
+ "scDEBART": ["transformer", "encoder_decoder", "de_pretraining", "masked_pretraining"],
+ "scDisentangle": ["autoencoder", "disentangled_latent_generator", "sequential_residual_latents", "attribute_embeddings"],
+ "Small-model zero-shot": ["kernel_transfer", "ridge_regression", "small_mlp"],
+ "Zo-1": ["kernel_transfer", "reduced_rank_operator", "flow_head"]
 }

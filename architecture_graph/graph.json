@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "created_on": "2026-11-04",
-    "input_commit": "43aaa321771be60a986eaff312504b41bd1fc60c",
-    "nodes": 77,
-    "edges": 429,
-    "backbone_edges": 366,
-    "module_only_edges": 63,
-    "connected_components": 23,
+    "created_on": "2026-12-23",
+    "input_commit": "5ca2bd03b76ba9b9a6c109ab43bbadc4aad5b074",
+    "nodes": 89,
+    "edges": 564,
+    "backbone_edges": 486,
+    "module_only_edges": 78,
+    "connected_components": 25,
     "isolates": [
       "AlphaCell",
       "CODEX",
@@ -15,6 +15,7 @@
       "Cell Painting CNN",
       "CellDrift",
       "DREEP",
+      "GENESIS",
       "LCD",
       "MOASL",
       "PRnet",
@@ -29,7 +30,7 @@
       "UniPert-G2CP",
       "biolord"
     ],
-    "scope": "77 methods in root README model tables; scFM and benchmark rows excluded",
+    "scope": "89 methods in root README model tables; scFM and benchmark rows excluded",
     "score": "Weighted Jaccard over curated architecture tags; family weights 3, autoencoder/diffusion parent 1, regulatory/factorization families 2, modules/details 1. Edges require at least one shared eligible family/module.",
     "interpretation": "Annotation-derived structural similarity, not measured functional similarity, performance, inheritance, or publication chronology."
   },
@@ -92,9 +93,9 @@
       "notes": "",
       "features": "Bulk expression: nearest-neighbor prediction and tensor completion for unmeasured drug–cell-type profiles.",
       "degree": 2,
-      "x": 0.193,
+      "x": 0.562,
       "y": 0.77,
-      "lx": 0.193,
+      "lx": 0.562,
       "ly": 0.782
     },
     {
@@ -123,11 +124,11 @@
       ],
       "notes": "",
       "features": "VAE latent-space vector arithmetic transfers perturbation effects to held-out cell populations.",
-      "degree": 23,
-      "x": 0.525453,
-      "y": 0.34815,
-      "lx": 0.525453,
-      "ly": 0.36015
+      "degree": 26,
+      "x": 0.361979,
+      "y": 0.36336,
+      "lx": 0.361979,
+      "ly": 0.362884
     },
     {
       "id": "CellBox",
@@ -151,10 +152,10 @@
       "notes": "",
       "features": "Interpretable dynamical network model of signaling and viability responses, used to design cancer drug combinations.",
       "degree": 1,
-      "x": 0.406621,
-      "y": 0.631757,
-      "lx": 0.406621,
-      "ly": 0.643757
+      "x": 0.146326,
+      "y": 0.19012,
+      "lx": 0.146326,
+      "ly": 0.20212
     },
     {
       "id": "chemCPA",
@@ -181,11 +182,11 @@
       ],
       "notes": "",
       "features": "Chemical-structure embeddings extend a compositional autoencoder to predict responses to unseen drugs.",
-      "degree": 23,
-      "x": 0.348708,
-      "y": 0.381406,
-      "lx": 0.348708,
-      "ly": 0.393406
+      "degree": 26,
+      "x": 0.284412,
+      "y": 0.406528,
+      "lx": 0.284412,
+      "ly": 0.418528
     },
     {
       "id": "MultiCPA",
@@ -212,11 +213,11 @@
       ],
       "notes": "",
       "features": "Compositional latent modeling of multimodal perturbation responses, including unseen combinations of measured interventions.",
-      "degree": 23,
-      "x": 0.378347,
-      "y": 0.343729,
-      "lx": 0.378347,
-      "ly": 0.355729
+      "degree": 26,
+      "x": 0.302964,
+      "y": 0.317839,
+      "lx": 0.302964,
+      "ly": 0.322705
     },
     {
       "id": "scPreGAN",
@@ -235,17 +236,17 @@
       "inherited_tags": [],
       "group": "latent",
       "paper_url": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
-      "figure_url": "",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png",
       "evidence_urls": [
         "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485"
       ],
       "notes": "",
       "features": "Combines an autoencoder with adversarial generation to predict perturbed single-cell expression distributions.",
-      "degree": 24,
-      "x": 0.428949,
-      "y": 0.501034,
-      "lx": 0.428949,
-      "ly": 0.513034
+      "degree": 27,
+      "x": 0.289732,
+      "y": 0.455524,
+      "lx": 0.289732,
+      "ly": 0.467524
     },
     {
       "id": "CellOT",
@@ -271,10 +272,10 @@
       "notes": "",
       "features": "Learns neural optimal-transport maps between unpaired control and treated cell distributions; fits a map per perturbation.",
       "degree": 3,
-      "x": 0.94,
-      "y": 0.546021,
-      "lx": 0.94,
-      "ly": 0.558021
+      "x": 0.06,
+      "y": 0.399708,
+      "lx": 0.06,
+      "ly": 0.411708
     },
     {
       "id": "CPA",
@@ -299,11 +300,11 @@
       ],
       "notes": "",
       "features": "Disentangles basal state, perturbations, and covariates; composes latent effects to predict doses and perturbation combinations.",
-      "degree": 23,
-      "x": 0.398612,
-      "y": 0.445629,
-      "lx": 0.398612,
-      "ly": 0.457629
+      "degree": 26,
+      "x": 0.285206,
+      "y": 0.358325,
+      "lx": 0.285206,
+      "ly": 0.370325
     },
     {
       "id": "GEARS",
@@ -331,10 +332,10 @@
       "notes": "",
       "features": "GO-derived perturbation graphs and coexpression graphs support prediction of unseen genetic perturbations and combinations.",
       "degree": 6,
-      "x": 0.21645,
-      "y": 0.644806,
-      "lx": 0.21645,
-      "ly": 0.656806
+      "x": 0.193341,
+      "y": 0.617145,
+      "lx": 0.193341,
+      "ly": 0.629145
     },
     {
       "id": "ontoVAE",
@@ -362,11 +363,11 @@
       ],
       "notes": "",
       "features": "Ontology-structured VAE decoder yields interpretable pathway activities and supports in silico genetic/drug perturbations.",
-      "degree": 23,
-      "x": 0.526007,
-      "y": 0.449684,
-      "lx": 0.526007,
-      "ly": 0.461684
+      "degree": 26,
+      "x": 0.394828,
+      "y": 0.373959,
+      "lx": 0.394828,
+      "ly": 0.385985
     },
     {
       "id": "SAMS-VAE",
@@ -396,11 +397,11 @@
       ],
       "notes": "",
       "features": "Sparse additive perturbation embeddings compose with basal cell states in a VAE for response modeling.",
-      "degree": 23,
-      "x": 0.473042,
-      "y": 0.426979,
-      "lx": 0.473042,
-      "ly": 0.438979
+      "degree": 26,
+      "x": 0.337392,
+      "y": 0.397675,
+      "lx": 0.337392,
+      "ly": 0.396639
     },
     {
       "id": "scDiff",
@@ -428,11 +429,11 @@
       ],
       "notes": "",
       "features": "Conditional diffusion framework for multiple single-cell tasks, including perturbation-response prediction.",
-      "degree": 5,
-      "x": 0.47506,
-      "y": 0.159726,
-      "lx": 0.47506,
-      "ly": 0.171726
+      "degree": 6,
+      "x": 0.612149,
+      "y": 0.521542,
+      "lx": 0.612149,
+      "ly": 0.529281
     },
     {
       "id": "scVIDR",
@@ -462,11 +463,11 @@
       ],
       "notes": "",
       "features": "VAE with cell-type-specific latent response vectors and dose interpolation for chemical perturbations.",
-      "degree": 23,
-      "x": 0.456956,
-      "y": 0.386682,
-      "lx": 0.456956,
-      "ly": 0.398682
+      "degree": 26,
+      "x": 0.387325,
+      "y": 0.319632,
+      "lx": 0.387325,
+      "ly": 0.329041
     },
     {
       "id": "biolord",
@@ -492,9 +493,9 @@
       "notes": "Disentangled latent-code generator; no VAE posterior is inferred from the name or decoder alone.",
       "features": "Disentangles known attributes from residual cell variation and generates counterfactuals by changing attribute embeddings.",
       "degree": 0,
-      "x": 0.07,
+      "x": 0.685,
       "y": 0.96,
-      "lx": 0.07,
+      "lx": 0.685,
       "ly": 0.972
     },
     {
@@ -519,10 +520,10 @@
       "notes": "",
       "features": "Counterfactual deep learning predicts cancer-cell-line responses to unseen intervention combinations and can incorporate GO priors.",
       "degree": 0,
-      "x": 0.808,
-      "y": 0.77,
-      "lx": 0.808,
-      "ly": 0.782
+      "x": 0.316,
+      "y": 0.833333,
+      "lx": 0.316,
+      "ly": 0.845333
     },
     {
       "id": "cycleCDR",
@@ -550,10 +551,10 @@
       "notes": "",
       "features": "Uses cycle-consistency constraints for bidirectional control–perturbed state mapping; evaluated on chemical and genetic responses.",
       "degree": 8,
-      "x": 0.285799,
-      "y": 0.58451,
-      "lx": 0.285799,
-      "ly": 0.59651
+      "x": 0.25774,
+      "y": 0.584985,
+      "lx": 0.25774,
+      "ly": 0.596985
     },
     {
       "id": "PRnet",
@@ -579,10 +580,10 @@
       "notes": "",
       "features": "Conditions on compound structure and baseline expression to generate chemical responses at bulk and single-cell resolution.",
       "degree": 0,
-      "x": 0.808,
-      "y": 0.833333,
-      "lx": 0.808,
-      "ly": 0.845333
+      "x": 0.439,
+      "y": 0.896667,
+      "lx": 0.439,
+      "ly": 0.908667
     },
     {
       "id": "scDisInFact",
@@ -612,11 +613,11 @@
       ],
       "notes": "",
       "features": "Disentangled VAE separates shared biology, condition-specific factors, and batch effects for integration and condition-response prediction.",
-      "degree": 23,
-      "x": 0.647822,
-      "y": 0.434187,
-      "lx": 0.647822,
-      "ly": 0.446187
+      "degree": 26,
+      "x": 0.359716,
+      "y": 0.425496,
+      "lx": 0.359716,
+      "ly": 0.444789
     },
     {
       "id": "scLAMBDA",
@@ -646,11 +647,11 @@
       ],
       "notes": "",
       "features": "VAE with language-model-derived gene embeddings separates basal and perturbation-specific representations for single/multi-gene prediction.",
-      "degree": 23,
-      "x": 0.587942,
-      "y": 0.457116,
-      "lx": 0.587942,
-      "ly": 0.469116
+      "degree": 26,
+      "x": 0.333125,
+      "y": 0.365564,
+      "lx": 0.333125,
+      "ly": 0.380204
     },
     {
       "id": "STAMP",
@@ -674,10 +675,10 @@
       "notes": "",
       "features": "Decomposes genetic-response prediction into differential-expression detection, change direction, and change magnitude.",
       "degree": 0,
-      "x": 0.439,
-      "y": 0.896667,
-      "lx": 0.439,
-      "ly": 0.908667
+      "x": 0.07,
+      "y": 0.96,
+      "lx": 0.07,
+      "ly": 0.972
     },
     {
       "id": "TranSiGen",
@@ -707,11 +708,11 @@
       ],
       "notes": "",
       "features": "Self-supervised generative representations combine baseline expression and molecular structure to reconstruct chemical-induced transcriptional profiles.",
-      "degree": 23,
-      "x": 0.469389,
-      "y": 0.347624,
-      "lx": 0.469389,
-      "ly": 0.359624
+      "degree": 26,
+      "x": 0.396415,
+      "y": 0.434799,
+      "lx": 0.396415,
+      "ly": 0.461282
     },
     {
       "id": "CausalGRN",
@@ -737,10 +738,10 @@
       "notes": "",
       "features": "Infers a network skeleton, orients edges using CRISPR effects, and predicts downstream responses through the directed regulatory network.",
       "degree": 2,
-      "x": 0.06,
-      "y": 0.327628,
-      "lx": 0.06,
-      "ly": 0.339628
+      "x": 0.157855,
+      "y": 0.120135,
+      "lx": 0.157855,
+      "ly": 0.132135
     },
     {
       "id": "CellFlow",
@@ -767,11 +768,11 @@
       ],
       "notes": "",
       "features": "Conditional flow matching generates cell-phenotype distributions for chemical, genetic, and signaling perturbations.",
-      "degree": 14,
-      "x": 0.922789,
-      "y": 0.195405,
-      "lx": 0.922789,
-      "ly": 0.207405
+      "degree": 19,
+      "x": 0.850135,
+      "y": 0.299068,
+      "lx": 0.850135,
+      "ly": 0.309392
     },
     {
       "id": "Cradle-VAE",
@@ -799,11 +800,11 @@
       ],
       "notes": "",
       "features": "Counterfactual artifact disentanglement separates technical effects from biological perturbation signals in a causal generative VAE.",
-      "degree": 23,
-      "x": 0.584299,
-      "y": 0.427667,
-      "lx": 0.584299,
-      "ly": 0.439667
+      "degree": 26,
+      "x": 0.355422,
+      "y": 0.334611,
+      "lx": 0.355422,
+      "ly": 0.345288
     },
     {
       "id": "GPerturb",
@@ -829,10 +830,10 @@
       "notes": "",
       "features": "Sparse Gaussian-process regression models gene-level perturbation effects and provides uncertainty estimates, including for dose responses.",
       "degree": 1,
-      "x": 0.696659,
-      "y": 0.66,
-      "lx": 0.696659,
-      "ly": 0.672
+      "x": 0.365082,
+      "y": 0.1,
+      "lx": 0.365082,
+      "ly": 0.112
     },
     {
       "id": "IMPA",
@@ -859,11 +860,11 @@
       ],
       "notes": "",
       "features": "Conditional adversarial autoencoder transfers perturbation style to control-cell images to generate morphological responses.",
-      "degree": 24,
-      "x": 0.47237,
-      "y": 0.525531,
-      "lx": 0.47237,
-      "ly": 0.537531
+      "degree": 27,
+      "x": 0.331883,
+      "y": 0.476801,
+      "lx": 0.331883,
+      "ly": 0.488801
     },
     {
       "id": "PerturbNet",
@@ -889,9 +890,9 @@
       "notes": "Normalizing flow is annotated separately from flow-matching training.",
       "features": "Conditional normalizing flows link perturbation representations to cell-state distributions for unseen chemicals, gene interventions, and coding variants.",
       "degree": 0,
-      "x": 0.316,
+      "x": 0.931,
       "y": 0.896667,
-      "lx": 0.316,
+      "lx": 0.931,
       "ly": 0.908667
     },
     {
@@ -917,11 +918,11 @@
       ],
       "notes": "",
       "features": "Attention-based integration of diverse gene embeddings predicts expression responses to unmeasured genetic perturbations.",
-      "degree": 14,
-      "x": 0.748006,
-      "y": 0.1,
-      "lx": 0.748006,
-      "ly": 0.112
+      "degree": 17,
+      "x": 0.713524,
+      "y": 0.241686,
+      "lx": 0.713524,
+      "ly": 0.242798
     },
     {
       "id": "Scouter",
@@ -947,10 +948,10 @@
       "notes": "",
       "features": "Uses LLM-derived gene embeddings and a compressor–generator network to predict unseen genetic perturbation responses.",
       "degree": 0,
-      "x": 0.562,
-      "y": 0.896667,
-      "lx": 0.562,
-      "ly": 0.908667
+      "x": 0.193,
+      "y": 0.96,
+      "lx": 0.193,
+      "ly": 0.972
     },
     {
       "id": "Squidiff",
@@ -978,11 +979,53 @@
       ],
       "notes": "",
       "features": "Diffusion-based generation models cell development and transcriptomic responses to perturbations.",
-      "degree": 5,
-      "x": 0.432272,
-      "y": 0.143659,
-      "lx": 0.432272,
-      "ly": 0.155659
+      "degree": 6,
+      "x": 0.671198,
+      "y": 0.497549,
+      "lx": 0.671198,
+      "ly": 0.509549
+    },
+    {
+      "id": "Bison",
+      "name": "Bison",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Masked diffusion LM + FSQ autoencoder",
+      "tags": [
+        "attention",
+        "autoencoder",
+        "cross_dataset_training",
+        "diffusion_family",
+        "fsq_codes",
+        "masked_diffusion",
+        "shared_gene_encoder",
+        "transformer"
+      ],
+      "explicit_tags": [
+        "masked_diffusion",
+        "transformer",
+        "autoencoder",
+        "fsq_codes",
+        "shared_gene_encoder",
+        "cross_dataset_training"
+      ],
+      "inherited_tags": [
+        "attention",
+        "diffusion_family"
+      ],
+      "group": "latent",
+      "paper_url": "https://arxiv.org/abs/2609.32467",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2609.32467"
+      ],
+      "notes": "FSQ encoder/decoder over native gene panels plus two masked discrete-diffusion Transformers (paper Fig. 4).",
+      "features": "FSQ-coded shared gene slots connect native assay panels; two masked discrete-diffusion Transformers compose context-dependent responses with molecular deviations to predict unseen-compound responses across datasets.",
+      "degree": 43,
+      "x": 0.664183,
+      "y": 0.321345,
+      "lx": 0.664183,
+      "ly": 0.333345
     },
     {
       "id": "Conditional Monge Gap",
@@ -1008,10 +1051,10 @@
       "notes": "",
       "features": "Conditional optimal transport models drug-, dose-, and combination-dependent single-cell response distributions.",
       "degree": 3,
-      "x": 0.928481,
-      "y": 0.581795,
-      "lx": 0.928481,
-      "ly": 0.593178
+      "x": 0.073241,
+      "y": 0.370466,
+      "lx": 0.073241,
+      "ly": 0.382466
     },
     {
       "id": "CSTATE",
@@ -1037,10 +1080,79 @@
       "notes": "",
       "features": "Structural causal modeling over latent gene modules estimates intervention effects conditional on cellular context.",
       "degree": 0,
-      "x": 0.931,
-      "y": 0.77,
-      "lx": 0.931,
-      "ly": 0.782
+      "x": 0.439,
+      "y": 0.833333,
+      "lx": 0.439,
+      "ly": 0.845333
+    },
+    {
+      "id": "CytoWave",
+      "name": "CytoWave",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Transformer encoder + query decoder",
+      "tags": [
+        "attention",
+        "contrastive_alignment",
+        "latent_shift",
+        "masked_pretraining",
+        "query_decoder",
+        "transformer"
+      ],
+      "explicit_tags": [
+        "transformer",
+        "masked_pretraining",
+        "query_decoder",
+        "latent_shift",
+        "contrastive_alignment"
+      ],
+      "inherited_tags": [
+        "attention"
+      ],
+      "group": "transformer",
+      "paper_url": "https://arxiv.org/abs/2611.02311",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.02311"
+      ],
+      "notes": "Joint Transformer encoder, perturbation operator producing a latent shift, and query-based decoder (paper Fig. 1).",
+      "features": "Two-stage perturbation-centric pretraining: masked recovery on control cells, then control-to-perturbed prediction with contrastive perturbation alignment, using cross-species genetic screens unified by orthology.",
+      "degree": 17,
+      "x": 0.764641,
+      "y": 0.240172,
+      "lx": 0.764641,
+      "ly": 0.243465
+    },
+    {
+      "id": "GENESIS",
+      "name": "GENESIS",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Noise-conditioned MLP (energy score)",
+      "tags": [
+        "conditional_generation",
+        "energy_score_generator",
+        "noise_conditioned_mlp"
+      ],
+      "explicit_tags": [
+        "energy_score_generator",
+        "noise_conditioned_mlp",
+        "conditional_generation"
+      ],
+      "inherited_tags": [],
+      "group": "other",
+      "paper_url": "https://doi.org/10.64898/2026.10.30.763081",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/GENESIS_Figure1.png",
+      "evidence_urls": [
+        "https://doi.org/10.64898/2026.10.30.763081"
+      ],
+      "notes": "Covariate embeddings plus noise into an MLP trained with the energy score (paper Fig. 1a-b); no shared architecture family.",
+      "features": "Learned covariate embeddings plus injected noise feed an MLP that samples single-cell profiles; trained with the energy score and evaluated against replicate reproducibility on Tahoe-100M and a PBMC cytokine atlas.",
+      "degree": 0,
+      "x": 0.07,
+      "y": 0.896667,
+      "lx": 0.07,
+      "ly": 0.908667
     },
     {
       "id": "LCD",
@@ -1066,10 +1178,10 @@
       "notes": "Mechanistic latent causal SDE; not assigned to the denoising/masked generative diffusion family.",
       "features": "Latent causal diffusion models gene-regulatory dynamics and unseen perturbation combinations; CLIPR interprets direct causal effects.",
       "degree": 0,
-      "x": 0.562,
-      "y": 0.833333,
-      "lx": 0.562,
-      "ly": 0.845333
+      "x": 0.193,
+      "y": 0.896667,
+      "lx": 0.193,
+      "ly": 0.908667
     },
     {
       "id": "MultiPert",
@@ -1100,11 +1212,44 @@
       ],
       "notes": "Includes a transcriptomic VAE and a proteomic autoencoder, plus dual attention.",
       "features": "Adversarial alignment and dual attention model perturbation responses across single-cell omics modalities.",
-      "degree": 35,
-      "x": 0.693999,
-      "y": 0.304863,
-      "lx": 0.693999,
-      "ly": 0.316863
+      "degree": 40,
+      "x": 0.531746,
+      "y": 0.313973,
+      "lx": 0.531746,
+      "ly": 0.325973
+    },
+    {
+      "id": "OCCAM",
+      "name": "OCCAM",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "MLP autoencoder + FiLM",
+      "tags": [
+        "autoencoder",
+        "denoising_pretraining",
+        "film_conditioning",
+        "latent_shift"
+      ],
+      "explicit_tags": [
+        "autoencoder",
+        "denoising_pretraining",
+        "film_conditioning",
+        "latent_shift"
+      ],
+      "inherited_tags": [],
+      "group": "latent",
+      "paper_url": "https://arxiv.org/abs/2611.21959",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.21959"
+      ],
+      "notes": "MLP encoder/decoder pretrained by denoising; FiLM-conditioned latent shift for perturbations (paper Fig. 1).",
+      "features": "Denoising-pretrained MLP encoder with FiLM-conditioned latent shifts uses gene-interaction, text, and protein-sequence perturbation features to predict single and double perturbations across contexts.",
+      "degree": 26,
+      "x": 0.267174,
+      "y": 0.321629,
+      "lx": 0.267174,
+      "ly": 0.340764
     },
     {
       "id": "PertAdapt",
@@ -1129,11 +1274,11 @@
       ],
       "notes": "Adapter module is annotated; no one backbone is assumed for every supported foundation model.",
       "features": "Adds a perturbation-conditioned adapter and adaptive loss to foundation models for genetic-response prediction.",
-      "degree": 14,
-      "x": 0.744974,
-      "y": 0.126586,
-      "lx": 0.744974,
-      "ly": 0.138586
+      "degree": 17,
+      "x": 0.779773,
+      "y": 0.364285,
+      "lx": 0.779773,
+      "ly": 0.376285
     },
     {
       "id": "PerturbDiff",
@@ -1161,11 +1306,11 @@
       ],
       "notes": "",
       "features": "Functional diffusion operates on population distributions to model hidden-context variation in perturbation responses.",
-      "degree": 5,
-      "x": 0.508729,
-      "y": 0.129341,
-      "lx": 0.508729,
-      "ly": 0.141341
+      "degree": 6,
+      "x": 0.645931,
+      "y": 0.530719,
+      "lx": 0.645931,
+      "ly": 0.54698
     },
     {
       "id": "PerturbLDM",
@@ -1198,11 +1343,42 @@
       ],
       "notes": "",
       "features": "Conditional latent diffusion generates single-cell responses in specified drug and cellular contexts.",
-      "degree": 27,
-      "x": 0.496073,
-      "y": 0.277431,
-      "lx": 0.496073,
-      "ly": 0.289431
+      "degree": 30,
+      "x": 0.487327,
+      "y": 0.452201,
+      "lx": 0.487327,
+      "ly": 0.464201
+    },
+    {
+      "id": "PerturbScope",
+      "name": "PerturbScope",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Multi-agent LLM + residual predictor",
+      "tags": [
+        "knowledge_capsules",
+        "llm_agent",
+        "residual_predictor"
+      ],
+      "explicit_tags": [
+        "llm_agent",
+        "knowledge_capsules",
+        "residual_predictor"
+      ],
+      "inherited_tags": [],
+      "group": "other",
+      "paper_url": "https://arxiv.org/abs/2612.15571",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PerturbScope_Figure1.png",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.15571"
+      ],
+      "notes": "LLM agents build drug knowledge capsules consumed by a prior-plus-residual predictor.",
+      "features": "Teacher-audited LLM agents build validated drug knowledge capsules; a prior-plus-residual predictor uses them to output expression changes for unseen compounds.",
+      "degree": 2,
+      "x": 0.193,
+      "y": 0.77,
+      "lx": 0.193,
+      "ly": 0.782
     },
     {
       "id": "PopPert",
@@ -1233,11 +1409,11 @@
       ],
       "notes": "Transformer predictor and Gaussian-copula population model (source paper, Fig. 2 and model overview).",
       "features": "Models population-level joint expression distributions with a low-rank Gaussian copula, including cross-gene dependencies.",
-      "degree": 14,
-      "x": 0.920303,
-      "y": 0.162475,
-      "lx": 0.920303,
-      "ly": 0.174475
+      "degree": 17,
+      "x": 0.786673,
+      "y": 0.260707,
+      "lx": 0.786673,
+      "ly": 0.275982
     },
     {
       "id": "PrePR-CT",
@@ -1265,10 +1441,41 @@
       "notes": "",
       "features": "Cell-type-specific graphs and inductive biological priors support interpretable drug-response prediction in limited-data settings.",
       "degree": 6,
-      "x": 0.261975,
-      "y": 0.648524,
-      "lx": 0.261975,
-      "ly": 0.660524
+      "x": 0.2458,
+      "y": 0.66,
+      "lx": 0.2458,
+      "ly": 0.678233
+    },
+    {
+      "id": "RELAY",
+      "name": "RELAY",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Knowledge-kernel transfer",
+      "tags": [
+        "gene_mean_anchor",
+        "kernel_transfer",
+        "knowledge_kernel"
+      ],
+      "explicit_tags": [
+        "kernel_transfer",
+        "knowledge_kernel",
+        "gene_mean_anchor"
+      ],
+      "inherited_tags": [],
+      "group": "statistical",
+      "paper_url": "https://arxiv.org/abs/2611.37414",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/RELAY_Figure1.png",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.37414"
+      ],
+      "notes": "Non-LLM kernel transfer of response contrasts anchored on gene means (paper Fig. 1a).",
+      "features": "Lightweight, non-LLM method anchors on training gene means and transfers dense response contrasts over a biological knowledge kernel to call DE and direction of change for unseen perturbations.",
+      "degree": 2,
+      "x": 0.808,
+      "y": 0.77,
+      "lx": 0.808,
+      "ly": 0.782
     },
     {
       "id": "scBalFlow",
@@ -1298,11 +1505,113 @@
       ],
       "notes": "Staged flow matching with Transformer generation (source architecture Fig. 2).",
       "features": "Staged flow matching separates response-intensity prediction from expression generation to address imbalanced drug responses.",
-      "degree": 14,
-      "x": 0.890345,
-      "y": 0.115057,
-      "lx": 0.890345,
-      "ly": 0.133748
+      "degree": 19,
+      "x": 0.821717,
+      "y": 0.306796,
+      "lx": 0.821717,
+      "ly": 0.326078
+    },
+    {
+      "id": "scBIG",
+      "name": "scBIG",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Flow matching",
+      "tags": [
+        "flow_matching",
+        "gene_module_encoder",
+        "gene_relation_clustering"
+      ],
+      "explicit_tags": [
+        "flow_matching",
+        "gene_module_encoder",
+        "gene_relation_clustering"
+      ],
+      "inherited_tags": [],
+      "group": "diffusion",
+      "paper_url": "https://proceedings.mlr.press/v306/ruan26b.html",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIG_Figure1.png",
+      "evidence_urls": [
+        "https://proceedings.mlr.press/v306/ruan26b.html"
+      ],
+      "notes": "Conditional flow matching with gene-relation clustering modules (ICML 2026 abstract and Fig. 1).",
+      "features": "Gene-relation clustering and a gene-cluster-aware encoder supply module-level context to conditional flow matching for unseen and combinatorial genetic perturbations.",
+      "degree": 4,
+      "x": 0.926621,
+      "y": 0.262663,
+      "lx": 0.926621,
+      "ly": 0.274663
+    },
+    {
+      "id": "scBIG++",
+      "name": "scBIG++",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Flow matching + set encoder",
+      "tags": [
+        "flow_matching",
+        "gene_module_encoder",
+        "gene_relation_clustering",
+        "population_distribution_state",
+        "set_aggregation"
+      ],
+      "explicit_tags": [
+        "flow_matching",
+        "gene_module_encoder",
+        "gene_relation_clustering",
+        "set_aggregation",
+        "population_distribution_state"
+      ],
+      "inherited_tags": [],
+      "group": "diffusion",
+      "paper_url": "https://arxiv.org/abs/2611.11217",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIGpp_Figure1.png",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2611.11217"
+      ],
+      "notes": "Set-GCAE module context and population-conditioned flow over full gene sets (paper Fig. 1a).",
+      "features": "Extends scBIG to full-gene genetic and chemical prediction with cell-specific soft gene modules (Set-GCAE) and population-conditioned flow generation.",
+      "degree": 4,
+      "x": 0.94,
+      "y": 0.297182,
+      "lx": 0.94,
+      "ly": 0.309182
+    },
+    {
+      "id": "scDEBART",
+      "name": "scDEBART",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Transformer encoder–decoder (BART)",
+      "tags": [
+        "attention",
+        "de_pretraining",
+        "encoder_decoder",
+        "masked_pretraining",
+        "transformer"
+      ],
+      "explicit_tags": [
+        "transformer",
+        "encoder_decoder",
+        "de_pretraining",
+        "masked_pretraining"
+      ],
+      "inherited_tags": [
+        "attention"
+      ],
+      "group": "transformer",
+      "paper_url": "https://proceedings.mlr.press/v306/sung26a.html",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png",
+      "evidence_urls": [
+        "https://proceedings.mlr.press/v306/sung26a.html"
+      ],
+      "notes": "BART-style Transformer encoder-decoder pretrained on masked differential-expression profiles (paper Fig. 1).",
+      "features": "BART-style encoder–decoder pretrained to reconstruct masked log fold-changes on 6.28M differential-expression profiles from 66.6M cells, conditioned on basal expression and gene priors; fine-tuned on Perturb-seq.",
+      "degree": 17,
+      "x": 0.748507,
+      "y": 0.253854,
+      "lx": 0.748507,
+      "ly": 0.258228
     },
     {
       "id": "scDFM",
@@ -1333,11 +1642,44 @@
       ],
       "notes": "Flow matching with a differential Transformer backbone (source paper, Fig. 1).",
       "features": "Conditional flow matching with population-distribution alignment predicts genetic and chemical responses from unpaired cell populations.",
-      "degree": 14,
-      "x": 0.916353,
-      "y": 0.138116,
-      "lx": 0.916353,
-      "ly": 0.150376
+      "degree": 19,
+      "x": 0.817438,
+      "y": 0.279572,
+      "lx": 0.817438,
+      "ly": 0.290113
+    },
+    {
+      "id": "scDisentangle",
+      "name": "scDisentangle",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Autoencoder + sequential disentangled latents",
+      "tags": [
+        "attribute_embeddings",
+        "autoencoder",
+        "disentangled_latent_generator",
+        "sequential_residual_latents"
+      ],
+      "explicit_tags": [
+        "autoencoder",
+        "disentangled_latent_generator",
+        "sequential_residual_latents",
+        "attribute_embeddings"
+      ],
+      "inherited_tags": [],
+      "group": "latent",
+      "paper_url": "https://doi.org/10.64898/2026.11.04.764292",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png",
+      "evidence_urls": [
+        "https://doi.org/10.64898/2026.11.04.764292"
+      ],
+      "notes": "Base autoencoder (paper Fig. 1a) followed by sequential encoder-mapper pairs extracting observed and residual latent factors.",
+      "features": "Decomposes expression into observed attributes and a sequence of residual components, generating identity-preserving counterfactuals for cytokine, infection, and combinatorial genetic perturbations.",
+      "degree": 26,
+      "x": 0.348364,
+      "y": 0.262223,
+      "lx": 0.348364,
+      "ly": 0.274223
     },
     {
       "id": "scDRP",
@@ -1367,11 +1709,11 @@
       ],
       "notes": "",
       "features": "Disentangles perturbation-dependent response from cell identity to estimate heterogeneous individual treatment effects.",
-      "degree": 26,
-      "x": 0.703019,
-      "y": 0.472537,
-      "lx": 0.703019,
-      "ly": 0.484537
+      "degree": 29,
+      "x": 0.26314,
+      "y": 0.374718,
+      "lx": 0.26314,
+      "ly": 0.386718
     },
     {
       "id": "scLDM",
@@ -1403,11 +1745,11 @@
       ],
       "notes": "",
       "features": "VAE compression and conditional latent diffusion generate responses conditioned on baseline cell state, cell type, and perturbation.",
-      "degree": 38,
-      "x": 0.609411,
-      "y": 0.252904,
-      "lx": 0.609411,
-      "ly": 0.264904
+      "degree": 43,
+      "x": 0.568646,
+      "y": 0.39312,
+      "lx": 0.568646,
+      "ly": 0.40512
     },
     {
       "id": "scPert",
@@ -1435,11 +1777,42 @@
       ],
       "notes": "",
       "features": "Transformer fuses LLM-derived gene embeddings with structured biological knowledge for single and combinatorial genetic-response prediction.",
-      "degree": 14,
-      "x": 0.849915,
-      "y": 0.111413,
-      "lx": 0.849915,
-      "ly": 0.116461
+      "degree": 17,
+      "x": 0.78563,
+      "y": 0.299653,
+      "lx": 0.78563,
+      "ly": 0.31027
+    },
+    {
+      "id": "Small-model zero-shot",
+      "name": "Small-model zero-shot",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Kernel ridge + small NN",
+      "tags": [
+        "kernel_transfer",
+        "ridge_regression",
+        "small_mlp"
+      ],
+      "explicit_tags": [
+        "kernel_transfer",
+        "ridge_regression",
+        "small_mlp"
+      ],
+      "inherited_tags": [],
+      "group": "statistical",
+      "paper_url": "https://arxiv.org/abs/2612.12026",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Small-model_zero-shot_Figure1.png",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.12026"
+      ],
+      "notes": "Kernel ridge, per-gene ridge and a small neural network; non-generative.",
+      "features": "Non-generative kernel ridge, per-gene ridge, and a small neural network compose measured responses for compositional zero-shot prediction added to control expression.",
+      "degree": 2,
+      "x": 0.931,
+      "y": 0.77,
+      "lx": 0.931,
+      "ly": 0.782
     },
     {
       "id": "Stack",
@@ -1467,11 +1840,11 @@
       ],
       "notes": "",
       "features": "Cell-set foundation model uses prompt cells for in-context, counterfactual expression generation across cellular conditions.",
-      "degree": 14,
-      "x": 0.87208,
-      "y": 0.145177,
-      "lx": 0.87208,
-      "ly": 0.157177
+      "degree": 17,
+      "x": 0.786193,
+      "y": 0.324676,
+      "lx": 0.786193,
+      "ly": 0.343873
     },
     {
       "id": "STATE",
@@ -1500,11 +1873,11 @@
       ],
       "notes": "",
       "features": "Set-based transition model predicts context-dependent perturbation responses; observationally pretrained embeddings provide complementary cell-state information.",
-      "degree": 14,
-      "x": 0.861809,
-      "y": 0.164792,
-      "lx": 0.861809,
-      "ly": 0.176792
+      "degree": 17,
+      "x": 0.762518,
+      "y": 0.310664,
+      "lx": 0.762518,
+      "ly": 0.325936
     },
     {
       "id": "TxPert",
@@ -1532,10 +1905,10 @@
       "notes": "",
       "features": "Latent transfer integrates multiple gene-interaction knowledge graphs to predict genetic perturbation effects and cross-context responses.",
       "degree": 6,
-      "x": 0.172701,
-      "y": 0.588689,
-      "lx": 0.172701,
-      "ly": 0.600689
+      "x": 0.277541,
+      "y": 0.654328,
+      "lx": 0.277541,
+      "ly": 0.660095
     },
     {
       "id": "UniPert-G2CP",
@@ -1561,10 +1934,10 @@
       "notes": "",
       "features": "Unifies genetic and chemical molecular representations, then transfers genetic-screen information to chemical phenotype prediction.",
       "degree": 0,
-      "x": 0.931,
-      "y": 0.896667,
-      "lx": 0.931,
-      "ly": 0.908667
+      "x": 0.562,
+      "y": 0.96,
+      "lx": 0.562,
+      "ly": 0.972
     },
     {
       "id": "X-Cell",
@@ -1597,11 +1970,11 @@
       ],
       "notes": "Masked/remasking diffusion LM with a scGPT-initialized attention backbone; kept distinct from continuous denoising diffusion.",
       "features": "Diffusion language model uses multimodal biological priors to predict genetic perturbation responses across cellular contexts.",
-      "degree": 18,
-      "x": 0.78596,
-      "y": 0.147489,
-      "lx": 0.78596,
-      "ly": 0.159489
+      "degree": 21,
+      "x": 0.747044,
+      "y": 0.34199,
+      "lx": 0.747044,
+      "ly": 0.35399
     },
     {
       "id": "XPert",
@@ -1629,11 +2002,42 @@
       ],
       "notes": "",
       "features": "Biologically informed dual-branch transformer models baseline expression, drug-induced changes, and dose/time dependence.",
-      "degree": 14,
-      "x": 0.830877,
-      "y": 0.133951,
-      "lx": 0.830877,
-      "ly": 0.145951
+      "degree": 17,
+      "x": 0.765961,
+      "y": 0.27946,
+      "lx": 0.765961,
+      "ly": 0.290171
+    },
+    {
+      "id": "Zo-1",
+      "name": "Zo-1",
+      "year": 2026,
+      "section": "Genetic and chemical response prediction",
+      "structure_label": "Kernel retrieval + flow head",
+      "tags": [
+        "flow_head",
+        "kernel_transfer",
+        "reduced_rank_operator"
+      ],
+      "explicit_tags": [
+        "kernel_transfer",
+        "reduced_rank_operator",
+        "flow_head"
+      ],
+      "inherited_tags": [],
+      "group": "statistical",
+      "paper_url": "https://arxiv.org/abs/2612.04139",
+      "figure_url": "",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2612.04139"
+      ],
+      "notes": "Kernel retrieval with a reduced-rank transfer operator; optional flow head is not annotated as flow matching.",
+      "features": "Retrieval instead of pretraining: kernel-weighted responses of related perturbations are moved to the query context by a reduced-rank operator, with optional single-cell flow and count decoders.",
+      "degree": 2,
+      "x": 0.07,
+      "y": 0.833333,
+      "lx": 0.07,
+      "ly": 0.845333
     },
     {
       "id": "CellDrift",
@@ -1659,9 +2063,9 @@
       "notes": "",
       "features": "Generalized linear models and functional data analysis identify temporal perturbation-response patterns across cell types.",
       "degree": 0,
-      "x": 0.316,
+      "x": 0.808,
       "y": 0.833333,
-      "lx": 0.316,
+      "lx": 0.808,
       "ly": 0.845333
     },
     {
@@ -1693,11 +2097,11 @@
       ],
       "notes": "",
       "features": "Disentangles perturbation/state attributes and learns spatial Gaussian-process kernels for niche-aware counterfactual response prediction.",
-      "degree": 24,
-      "x": 0.602062,
-      "y": 0.488053,
-      "lx": 0.602062,
-      "ly": 0.500053
+      "degree": 27,
+      "x": 0.382883,
+      "y": 0.282274,
+      "lx": 0.382883,
+      "ly": 0.294274
     },
     {
       "id": "UNAGI",
@@ -1729,11 +2133,11 @@
       ],
       "notes": "",
       "features": "Learns disease-associated cellular dynamics and performs in silico gene/pathway/drug interventions for drug discovery and repurposing.",
-      "degree": 29,
-      "x": 0.387865,
-      "y": 0.499052,
-      "lx": 0.387865,
-      "ly": 0.511052
+      "degree": 32,
+      "x": 0.322247,
+      "y": 0.497054,
+      "lx": 0.322247,
+      "ly": 0.509054
     },
     {
       "id": "AlphaCell",
@@ -1757,10 +2161,10 @@
       "notes": "Multi-paradigm world-model framework; alternatives in the conceptual overview are not assigned as one fixed backbone.",
       "features": "World-model framework for simulating perturbation-induced cellular dynamics; described in a preprint.",
       "degree": 0,
-      "x": 0.685,
-      "y": 0.77,
-      "lx": 0.685,
-      "ly": 0.782
+      "x": 0.193,
+      "y": 0.833333,
+      "lx": 0.193,
+      "ly": 0.845333
     },
     {
       "id": "Celcomen",
@@ -1786,9 +2190,9 @@
       "notes": "",
       "features": "Causal graph modeling separates intra- and inter-cellular regulation to generate counterfactual spatial transcriptomics.",
       "degree": 0,
-      "x": 0.07,
+      "x": 0.562,
       "y": 0.833333,
-      "lx": 0.07,
+      "lx": 0.562,
       "ly": 0.845333
     },
     {
@@ -1820,11 +2224,11 @@
       ],
       "notes": "",
       "features": "Couples splicing kinetics with gene-regulatory interactions; supports in silico regulatory perturbation and cell-fate analysis.",
-      "degree": 26,
-      "x": 0.381058,
-      "y": 0.415538,
-      "lx": 0.381058,
-      "ly": 0.427538
+      "degree": 29,
+      "x": 0.307289,
+      "y": 0.280499,
+      "lx": 0.307289,
+      "ly": 0.292499
     },
     {
       "id": "BioDiscoveryAgent",
@@ -1847,10 +2251,10 @@
       ],
       "notes": "",
       "features": "LLM agent designs genetic perturbation experiments using biological knowledge and observed outcomes; experimental design rather than expression generation.",
-      "degree": 1,
-      "x": 0.439,
+      "degree": 2,
+      "x": 0.07,
       "y": 0.77,
-      "lx": 0.439,
+      "lx": 0.07,
       "ly": 0.782
     },
     {
@@ -1877,10 +2281,10 @@
       "notes": "",
       "features": "Inverse design: causally inspired graph networks propose therapeutic target combinations to move a diseased state toward a treated state.",
       "degree": 6,
-      "x": 0.225176,
-      "y": 0.613286,
-      "lx": 0.225176,
-      "ly": 0.625286
+      "x": 0.238666,
+      "y": 0.629355,
+      "lx": 0.238666,
+      "ly": 0.639162
     },
     {
       "id": "SequenTx",
@@ -1906,10 +2310,10 @@
       "notes": "",
       "features": "Combines a tumour cell-state model with reinforcement learning to design sequential drug treatments.",
       "degree": 0,
-      "x": 0.685,
-      "y": 0.896667,
-      "lx": 0.685,
-      "ly": 0.908667
+      "x": 0.316,
+      "y": 0.96,
+      "lx": 0.316,
+      "ly": 0.972
     },
     {
       "id": "DTD",
@@ -1928,16 +2332,16 @@
       "inherited_tags": [],
       "group": "statistical",
       "paper_url": "https://dl.acm.org/doi/abs/10.1145/3308558.3313476",
-      "figure_url": "",
+      "figure_url": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/DTD_Figure1.png",
       "evidence_urls": [
         "https://dl.acm.org/doi/abs/10.1145/3308558.3313476"
       ],
       "notes": "",
       "features": "Drug–target–disease association prediction by relational tensor factorization; not a single-cell response generator.",
       "degree": 2,
-      "x": 0.07,
+      "x": 0.439,
       "y": 0.77,
-      "lx": 0.07,
+      "lx": 0.439,
       "ly": 0.782
     },
     {
@@ -1964,9 +2368,9 @@
       "notes": "",
       "features": "Matrix factorization separates shared and condition-specific gene programs; an integration/interpretation method, not a response predictor.",
       "degree": 2,
-      "x": 0.316,
+      "x": 0.685,
       "y": 0.77,
-      "lx": 0.316,
+      "lx": 0.685,
       "ly": 0.782
     },
     {
@@ -1993,10 +2397,10 @@
       "notes": "",
       "features": "Separates treatment-associated signals from confounders and uses optimal transport to estimate single-cell treatment effects.",
       "degree": 3,
-      "x": 0.876053,
-      "y": 0.596842,
-      "lx": 0.876053,
-      "ly": 0.609458
+      "x": 0.060235,
+      "y": 0.340769,
+      "lx": 0.060235,
+      "ly": 0.352769
     },
     {
       "id": "contrastiveVI",
@@ -2024,11 +2428,11 @@
       ],
       "notes": "",
       "features": "Separates target-specific variation from variation shared with background/control cells; a contrastive analysis model.",
-      "degree": 23,
-      "x": 0.51718,
-      "y": 0.40834,
-      "lx": 0.51718,
-      "ly": 0.42034
+      "degree": 26,
+      "x": 0.413432,
+      "y": 0.408527,
+      "lx": 0.413432,
+      "ly": 0.4265
     },
     {
       "id": "DREEP",
@@ -2052,9 +2456,9 @@
       "notes": "",
       "features": "Uses pharmacogenomic sensitivity signatures and enrichment to estimate drug vulnerability from tumour-cell expression; not transcriptome generation.",
       "degree": 0,
-      "x": 0.439,
+      "x": 0.931,
       "y": 0.833333,
-      "lx": 0.439,
+      "lx": 0.931,
       "ly": 0.845333
     },
     {
@@ -2079,10 +2483,10 @@
       "notes": "",
       "features": "Contrastive similarity learning predicts drug mechanisms of action from transcriptomic signatures.",
       "degree": 0,
-      "x": 0.685,
-      "y": 0.833333,
-      "lx": 0.685,
-      "ly": 0.845333
+      "x": 0.316,
+      "y": 0.896667,
+      "lx": 0.316,
+      "ly": 0.908667
     },
     {
       "id": "sVAE",
@@ -2110,11 +2514,11 @@
       ],
       "notes": "",
       "features": "Models perturbations as sparse interventions on latent mechanisms to learn interpretable cellular representations.",
-      "degree": 23,
-      "x": 0.601724,
-      "y": 0.380875,
-      "lx": 0.601724,
-      "ly": 0.392875
+      "degree": 26,
+      "x": 0.372396,
+      "y": 0.401127,
+      "lx": 0.372396,
+      "ly": 0.412137
     },
     {
       "id": "Cell Painting CNN",
@@ -2138,9 +2542,9 @@
       "notes": "",
       "features": "Weakly supervised CNN learns morphological profiles from Cell Painting images; represents observed phenotypes rather than generating responses.",
       "degree": 0,
-      "x": 0.193,
+      "x": 0.685,
       "y": 0.833333,
-      "lx": 0.193,
+      "lx": 0.685,
       "ly": 0.845333
     },
     {
@@ -2169,10 +2573,10 @@
       "notes": "",
       "features": "GCN integrates chemical, interaction, and expression information to predict drug-pair synergy; endpoint is synergy, not cell-state generation.",
       "degree": 6,
-      "x": 0.175476,
-      "y": 0.617744,
-      "lx": 0.175476,
-      "ly": 0.629744
+      "x": 0.207214,
+      "y": 0.643036,
+      "lx": 0.207214,
+      "ly": 0.657229
     },
     {
       "id": "PertKGE",
@@ -2196,9 +2600,9 @@
       "notes": "",
       "features": "Knowledge-graph embedding of perturbation transcriptomics infers compound–protein interactions for target identification and virtual screening.",
       "degree": 0,
-      "x": 0.07,
+      "x": 0.685,
       "y": 0.896667,
-      "lx": 0.07,
+      "lx": 0.685,
       "ly": 0.908667
     },
     {
@@ -2229,11 +2633,11 @@
       ],
       "notes": "",
       "features": "Guide-supervised contrastive VAE separates perturbation effects from baseline heterogeneity for perturbation interpretation.",
-      "degree": 23,
-      "x": 0.656439,
-      "y": 0.395156,
-      "lx": 0.656439,
-      "ly": 0.407156
+      "degree": 26,
+      "x": 0.414037,
+      "y": 0.339154,
+      "lx": 0.414037,
+      "ly": 0.351154
     },
     {
       "id": "scRank",
@@ -2257,10 +2661,10 @@
       "notes": "",
       "features": "Perturbs cell-type-specific regulatory networks in silico to rank drug-responsive populations from untreated scRNA-seq.",
       "degree": 2,
-      "x": 0.064403,
-      "y": 0.377428,
-      "lx": 0.064403,
-      "ly": 0.389428
+      "x": 0.207309,
+      "y": 0.1038,
+      "lx": 0.207309,
+      "ly": 0.1158
     },
     {
       "id": "TAT",
@@ -2288,11 +2692,11 @@
       ],
       "notes": "",
       "features": "Transformer maps dose-dependent transcriptional profiles to compound activity in other assays; not a transcriptome-response generator.",
-      "degree": 14,
-      "x": 0.815726,
-      "y": 0.106599,
-      "lx": 0.815726,
-      "ly": 0.118599
+      "degree": 17,
+      "x": 0.743529,
+      "y": 0.285473,
+      "lx": 0.743529,
+      "ly": 0.309477
     },
     {
       "id": "CellCap",
@@ -2325,11 +2729,11 @@
       ],
       "notes": "",
       "features": "Sparse response programs and attention model how basal cell state shapes heterogeneous perturbation responses.",
-      "degree": 35,
-      "x": 0.665999,
-      "y": 0.286272,
-      "lx": 0.665999,
-      "ly": 0.298272
+      "degree": 40,
+      "x": 0.547788,
+      "y": 0.34024,
+      "lx": 0.547788,
+      "ly": 0.35224
     },
     {
       "id": "Pertpy",
@@ -2349,9 +2753,9 @@
       "notes": "Modular analysis toolkit; no single fixed architecture is assigned.",
       "features": "Modular perturbation-analysis toolkit covering datasets, annotations, distances, and statistical analyses; not one predictive model.",
       "degree": 0,
-      "x": 0.193,
+      "x": 0.808,
       "y": 0.896667,
-      "lx": 0.193,
+      "lx": 0.808,
       "ly": 0.908667
     },
     {
@@ -2376,10 +2780,10 @@
       "notes": "",
       "features": "Estimates continuous per-cell perturbation strength from downstream expression changes to resolve heterogeneous responses.",
       "degree": 0,
-      "x": 0.931,
-      "y": 0.833333,
-      "lx": 0.931,
-      "ly": 0.845333
+      "x": 0.562,
+      "y": 0.896667,
+      "lx": 0.562,
+      "ly": 0.908667
     },
     {
       "id": "scAgents",
@@ -2404,10 +2808,10 @@
       ],
       "notes": "",
       "features": "Multi-agent analysis framework generates models and executable workflows for single-cell perturbation tasks; not one fixed predictor.",
-      "degree": 1,
-      "x": 0.562,
+      "degree": 2,
+      "x": 0.316,
       "y": 0.77,
-      "lx": 0.562,
+      "lx": 0.316,
       "ly": 0.782
     },
     {
@@ -2432,10 +2836,10 @@
       "notes": "",
       "features": "Statistical model estimates the distribution and transcriptome-wide impact of differential-expression effects while accounting for estimation error.",
       "degree": 0,
-      "x": 0.808,
-      "y": 0.896667,
-      "lx": 0.808,
-      "ly": 0.908667
+      "x": 0.439,
+      "y": 0.96,
+      "lx": 0.439,
+      "ly": 0.972
     }
   ],
   "edges": [
@@ -2512,7 +2916,7 @@
       "source_paper": "https://www.nature.com/articles/s41467-024-55707-8",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/IMPA_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "PerturbLDM",
@@ -2558,6 +2962,21 @@
       "target_paper": "https://openreview.net/forum?id=HGJQvwGtfJ",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/BioDiscoveryAgent_Figure1.png",
       "target_figure": ""
+    },
+    {
+      "source": "scBIG",
+      "target": "scBIG++",
+      "weight": 0.714286,
+      "tag_jaccard": 0.714286,
+      "shared_weight": 5,
+      "shared_tags": "flow_matching;gene_module_encoder;gene_relation_clustering",
+      "shared_core_tags": "flow_matching",
+      "reason": "Flow matching",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.mlr.press/v306/ruan26b.html",
+      "target_paper": "https://arxiv.org/abs/2611.11217",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIG_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIGpp_Figure1.png"
     },
     {
       "source": "scDisInFact",
@@ -2948,6 +3367,36 @@
       "target_paper": "https://www.nature.com/articles/s41592-019-0494-8",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/sVAE_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "X-Cell",
+      "weight": 0.615385,
+      "tag_jaccard": 0.615385,
+      "shared_weight": 8,
+      "shared_tags": "attention;diffusion_family;masked_diffusion;transformer",
+      "shared_core_tags": "attention;diffusion_family;masked_diffusion;transformer",
+      "reason": "Attention module; Generative diffusion family; Masked diffusion; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807v1.abstract",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/X-Cell_Figure1.png"
+    },
+    {
+      "source": "BioDiscoveryAgent",
+      "target": "PerturbScope",
+      "weight": 0.6,
+      "tag_jaccard": 0.6,
+      "shared_weight": 3,
+      "shared_tags": "llm_agent",
+      "shared_core_tags": "llm_agent",
+      "reason": "LLM agent",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4252dc94531833029000f85dc5fac792-Abstract-Conference.html",
+      "target_paper": "https://arxiv.org/abs/2612.15571",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/BioDiscoveryAgent_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PerturbScope_Figure1.png"
     },
     {
       "source": "CINEMA-OT",
@@ -3535,6 +3984,21 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png"
     },
     {
+      "source": "CellFlow",
+      "target": "scBIG++",
+      "weight": 0.5,
+      "tag_jaccard": 0.5,
+      "shared_weight": 4,
+      "shared_tags": "flow_matching;set_aggregation",
+      "shared_core_tags": "flow_matching",
+      "reason": "Flow matching",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.biorxiv.org/content/10.1101/2025.04.11.648220v1",
+      "target_paper": "https://arxiv.org/abs/2611.11217",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellFlow_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIGpp_Figure1.png"
+    },
+    {
       "source": "Cradle-VAE",
       "target": "MultiPert",
       "weight": 0.5,
@@ -3548,6 +4012,21 @@
       "target_paper": "https://doi.org/10.1371/journal.pcbi.1014054",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Cradle-VAE_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png"
+    },
+    {
+      "source": "CytoWave",
+      "target": "scDEBART",
+      "weight": 0.5,
+      "tag_jaccard": 0.5,
+      "shared_weight": 5,
+      "shared_tags": "attention;masked_pretraining;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
     },
     {
       "source": "DRSPRING",
@@ -3576,7 +4055,7 @@
       "edge_type": "shared_backbone",
       "source_paper": "https://dl.acm.org/doi/abs/10.1145/3308558.3313476",
       "target_paper": "https://doi.org/10.1186/s13059-022-02649-3",
-      "source_figure": "",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/DTD_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scINSIGHT_Figure1.png"
     },
     {
@@ -3698,6 +4177,21 @@
       "target_paper": "https://www.nature.com/articles/s41587-026-03113-4",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PDGrapher_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/TxPert_Architecture_Figure2.png"
+    },
+    {
+      "source": "PerturbScope",
+      "target": "scAgents",
+      "weight": 0.5,
+      "tag_jaccard": 0.5,
+      "shared_weight": 3,
+      "shared_tags": "llm_agent",
+      "shared_core_tags": "llm_agent",
+      "reason": "LLM agent",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2612.15571",
+      "target_paper": "https://openreview.net/forum?id=HGJQvwGtfJ",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PerturbScope_Figure1.png",
+      "target_figure": ""
     },
     {
       "source": "SAMS-VAE",
@@ -3835,6 +4329,51 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scVIDR_Figure1.jpg"
     },
     {
+      "source": "STATE",
+      "target": "scDEBART",
+      "weight": 0.5,
+      "tag_jaccard": 0.5,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.1016/j.cell.2026.07.052",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/STATE_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
+      "source": "Stack",
+      "target": "scDEBART",
+      "weight": 0.5,
+      "tag_jaccard": 0.5,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.biorxiv.org/content/10.64898/2026.01.09.698608v1",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Stack_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
+      "source": "TAT",
+      "target": "scDEBART",
+      "weight": 0.5,
+      "tag_jaccard": 0.5,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://pubs.acs.org/doi/full/10.1021/acs.jcim.3c01855",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/TAT_Architecture_Figure2.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
       "source": "TranSiGen",
       "target": "scDisInFact",
       "weight": 0.5,
@@ -3893,6 +4432,36 @@
       "target_paper": "https://doi.org/10.1093/bioinformatics/btae248",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/UNAGI_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/cycleCDR_Figure1.jpg"
+    },
+    {
+      "source": "XPert",
+      "target": "scDEBART",
+      "weight": 0.5,
+      "tag_jaccard": 0.5,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.nature.com/articles/s42256-025-01165-w",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/XPert_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
+      "source": "scDEBART",
+      "target": "scPert",
+      "weight": 0.5,
+      "tag_jaccard": 0.5,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "target_paper": "https://www.biorxiv.org/content/10.64898/2026.04.24.720560v1.abstract",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPert_Figure1.png"
     },
     {
       "source": "scDisInFact",
@@ -4163,6 +4732,81 @@
       "target_paper": "https://doi.org/10.1093/bib/bbag482",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Cradle-VAE_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDRP_Figure1.webp"
+    },
+    {
+      "source": "CytoWave",
+      "target": "STATE",
+      "weight": 0.444444,
+      "tag_jaccard": 0.444444,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://doi.org/10.1016/j.cell.2026.07.052",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/STATE_Figure1.jpg"
+    },
+    {
+      "source": "CytoWave",
+      "target": "Stack",
+      "weight": 0.444444,
+      "tag_jaccard": 0.444444,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://www.biorxiv.org/content/10.64898/2026.01.09.698608v1",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Stack_Figure1.jpg"
+    },
+    {
+      "source": "CytoWave",
+      "target": "TAT",
+      "weight": 0.444444,
+      "tag_jaccard": 0.444444,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://pubs.acs.org/doi/full/10.1021/acs.jcim.3c01855",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/TAT_Architecture_Figure2.png"
+    },
+    {
+      "source": "CytoWave",
+      "target": "XPert",
+      "weight": 0.444444,
+      "tag_jaccard": 0.444444,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://www.nature.com/articles/s42256-025-01165-w",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/XPert_Figure1.png"
+    },
+    {
+      "source": "CytoWave",
+      "target": "scPert",
+      "weight": 0.444444,
+      "tag_jaccard": 0.444444,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://www.biorxiv.org/content/10.64898/2026.04.24.720560v1.abstract",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPert_Figure1.png"
     },
     {
       "source": "MultiPert",
@@ -4540,6 +5184,21 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png"
     },
     {
+      "source": "CellFlow",
+      "target": "scBIG",
+      "weight": 0.428571,
+      "tag_jaccard": 0.428571,
+      "shared_weight": 3,
+      "shared_tags": "flow_matching",
+      "shared_core_tags": "flow_matching",
+      "reason": "Flow matching",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.biorxiv.org/content/10.1101/2025.04.11.648220v1",
+      "target_paper": "https://proceedings.mlr.press/v306/ruan26b.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellFlow_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIG_Figure1.png"
+    },
+    {
       "source": "DRSPRING",
       "target": "GEARS",
       "weight": 0.428571,
@@ -4628,6 +5287,51 @@
       "target_paper": "https://www.nature.com/articles/s41587-026-03113-4",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PrePR-CT_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/TxPert_Architecture_Figure2.png"
+    },
+    {
+      "source": "RELAY",
+      "target": "Small-model zero-shot",
+      "weight": 0.428571,
+      "tag_jaccard": 0.428571,
+      "shared_weight": 3,
+      "shared_tags": "kernel_transfer",
+      "shared_core_tags": "kernel_transfer",
+      "reason": "Kernel-based response transfer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.37414",
+      "target_paper": "https://arxiv.org/abs/2612.12026",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/RELAY_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Small-model_zero-shot_Figure1.png"
+    },
+    {
+      "source": "RELAY",
+      "target": "Zo-1",
+      "weight": 0.428571,
+      "tag_jaccard": 0.428571,
+      "shared_weight": 3,
+      "shared_tags": "kernel_transfer",
+      "shared_core_tags": "kernel_transfer",
+      "reason": "Kernel-based response transfer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.37414",
+      "target_paper": "https://arxiv.org/abs/2612.04139",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/RELAY_Figure1.png",
+      "target_figure": ""
+    },
+    {
+      "source": "Small-model zero-shot",
+      "target": "Zo-1",
+      "weight": 0.428571,
+      "tag_jaccard": 0.428571,
+      "shared_weight": 3,
+      "shared_tags": "kernel_transfer",
+      "shared_core_tags": "kernel_transfer",
+      "reason": "Kernel-based response transfer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2612.12026",
+      "target_paper": "https://arxiv.org/abs/2612.04139",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Small-model_zero-shot_Figure1.png",
+      "target_figure": ""
     },
     {
       "source": "CONCERT",
@@ -4776,7 +5480,7 @@
       "edge_type": "shared_backbone",
       "source_paper": "https://dl.acm.org/doi/abs/10.1145/3308558.3313476",
       "target_paper": "https://psb.stanford.edu/psb-online/proceedings/psb18/hodos.pdf",
-      "source_figure": "",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/DTD_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Hodos_et_al._Architecture_Figure2.png"
     },
     {
@@ -5212,7 +5916,7 @@
       "source_paper": "https://doi.org/10.1093/bioinformatics/btae248",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/cycleCDR_Figure1.jpg",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "CONCERT",
@@ -5365,6 +6069,21 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scVIDR_Figure1.jpg"
     },
     {
+      "source": "PopPert",
+      "target": "scDEBART",
+      "weight": 0.363636,
+      "tag_jaccard": 0.363636,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.01357",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PopPert_Architecture_Figure2.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
       "source": "RegVelo",
       "target": "SAMS-VAE",
       "weight": 0.363636,
@@ -5512,7 +6231,37 @@
       "source_paper": "https://doi.org/10.1038/s41551-025-01423-7",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/UNAGI_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "scBalFlow",
+      "target": "scDEBART",
+      "weight": 0.363636,
+      "tag_jaccard": 0.363636,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.1093/bioinformatics/btag682",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBalFlow_Architecture_Figure2.webp",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
+      "source": "scDEBART",
+      "target": "scDFM",
+      "weight": 0.363636,
+      "tag_jaccard": 0.363636,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "target_paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/75f029a1289a47aa99c86588239f0c12-Abstract-Conference.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDFM_Figure1.png"
     },
     {
       "source": "scDisInFact",
@@ -5708,6 +6457,51 @@
       "target_paper": "https://doi.org/10.1038/s41551-025-01423-7",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Cradle-VAE_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/UNAGI_Figure1.png"
+    },
+    {
+      "source": "CytoWave",
+      "target": "PopPert",
+      "weight": 0.333333,
+      "tag_jaccard": 0.333333,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://arxiv.org/abs/2609.01357",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PopPert_Architecture_Figure2.png"
+    },
+    {
+      "source": "CytoWave",
+      "target": "scBalFlow",
+      "weight": 0.333333,
+      "tag_jaccard": 0.333333,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag682",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBalFlow_Architecture_Figure2.webp"
+    },
+    {
+      "source": "CytoWave",
+      "target": "scDFM",
+      "weight": 0.333333,
+      "tag_jaccard": 0.333333,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/75f029a1289a47aa99c86588239f0c12-Abstract-Conference.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDFM_Figure1.png"
     },
     {
       "source": "DRSPRING",
@@ -5935,6 +6729,96 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png"
     },
     {
+      "source": "X-Cell",
+      "target": "scDEBART",
+      "weight": 0.333333,
+      "tag_jaccard": 0.333333,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807v1.abstract",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/X-Cell_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "STATE",
+      "weight": 0.307692,
+      "tag_jaccard": 0.307692,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1016/j.cell.2026.07.052",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/STATE_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "Stack",
+      "weight": 0.307692,
+      "tag_jaccard": 0.307692,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.biorxiv.org/content/10.64898/2026.01.09.698608v1",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Stack_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "TAT",
+      "weight": 0.307692,
+      "tag_jaccard": 0.307692,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://pubs.acs.org/doi/full/10.1021/acs.jcim.3c01855",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/TAT_Architecture_Figure2.png"
+    },
+    {
+      "source": "Bison",
+      "target": "XPert",
+      "weight": 0.307692,
+      "tag_jaccard": 0.307692,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.nature.com/articles/s42256-025-01165-w",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/XPert_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "scPert",
+      "weight": 0.307692,
+      "tag_jaccard": 0.307692,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.biorxiv.org/content/10.64898/2026.04.24.720560v1.abstract",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPert_Figure1.png"
+    },
+    {
       "source": "CONCERT",
       "target": "PerturbLDM",
       "weight": 0.307692,
@@ -5978,6 +6862,21 @@
       "target_paper": "https://doi.org/10.1093/bioinformatics/btag727",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CONCERT_Architecture_Figure2.jpg",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp"
+    },
+    {
+      "source": "CytoWave",
+      "target": "X-Cell",
+      "weight": 0.307692,
+      "tag_jaccard": 0.307692,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807v1.abstract",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/X-Cell_Figure1.png"
     },
     {
       "source": "PerturbLDM",
@@ -6160,6 +7059,36 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp"
     },
     {
+      "source": "scBIG",
+      "target": "scBalFlow",
+      "weight": 0.3,
+      "tag_jaccard": 0.3,
+      "shared_weight": 3,
+      "shared_tags": "flow_matching",
+      "shared_core_tags": "flow_matching",
+      "reason": "Flow matching",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.mlr.press/v306/ruan26b.html",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag682",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIG_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBalFlow_Architecture_Figure2.webp"
+    },
+    {
+      "source": "scBIG",
+      "target": "scDFM",
+      "weight": 0.3,
+      "tag_jaccard": 0.3,
+      "shared_weight": 3,
+      "shared_tags": "flow_matching",
+      "shared_core_tags": "flow_matching",
+      "reason": "Flow matching",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.mlr.press/v306/ruan26b.html",
+      "target_paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/75f029a1289a47aa99c86588239f0c12-Abstract-Conference.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIG_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDFM_Figure1.png"
+    },
+    {
       "source": "CellCap",
       "target": "UNAGI",
       "weight": 0.285714,
@@ -6203,6 +7132,21 @@
       "target_paper": "https://doi.org/10.1038/s41551-025-01423-7",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/UNAGI_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "scGen",
+      "weight": 0.285714,
+      "tag_jaccard": 0.285714,
+      "shared_weight": 2,
+      "shared_tags": "autoencoder;latent_shift",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://www.nature.com/articles/s41592-019-0494-8",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png"
     },
     {
       "source": "PerturbLDM",
@@ -6265,6 +7209,21 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/chemCPA_Figure1.png"
     },
     {
+      "source": "Bison",
+      "target": "scDEBART",
+      "weight": 0.266667,
+      "tag_jaccard": 0.266667,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
       "source": "CONCERT",
       "target": "UNAGI",
       "weight": 0.266667,
@@ -6295,6 +7254,66 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDRP_Figure1.webp"
     },
     {
+      "source": "Bison",
+      "target": "CytoWave",
+      "weight": 0.25,
+      "tag_jaccard": 0.25,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://arxiv.org/abs/2611.02311",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "PopPert",
+      "weight": 0.25,
+      "tag_jaccard": 0.25,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://arxiv.org/abs/2609.01357",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PopPert_Architecture_Figure2.png"
+    },
+    {
+      "source": "Bison",
+      "target": "scBalFlow",
+      "weight": 0.25,
+      "tag_jaccard": 0.25,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag682",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBalFlow_Architecture_Figure2.webp"
+    },
+    {
+      "source": "Bison",
+      "target": "scDFM",
+      "weight": 0.25,
+      "tag_jaccard": 0.25,
+      "shared_weight": 4,
+      "shared_tags": "attention;transformer",
+      "shared_core_tags": "attention;transformer",
+      "reason": "Attention module; Transformer",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/75f029a1289a47aa99c86588239f0c12-Abstract-Conference.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDFM_Figure1.png"
+    },
+    {
       "source": "MultiCPA",
       "target": "MultiPert",
       "weight": 0.25,
@@ -6308,6 +7327,21 @@
       "target_paper": "https://doi.org/10.1371/journal.pcbi.1014054",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiCPA_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "scVIDR",
+      "weight": 0.25,
+      "tag_jaccard": 0.25,
+      "shared_weight": 2,
+      "shared_tags": "autoencoder;latent_shift",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://www.cell.com/patterns/pdf/S2666-3899(23)00186-1.pdf",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scVIDR_Figure1.jpg"
     },
     {
       "source": "PDGrapher",
@@ -6368,6 +7402,36 @@
       "target_paper": "https://doi.org/10.1093/bioinformatics/btag727",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/UNAGI_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp"
+    },
+    {
+      "source": "scBIG++",
+      "target": "scBalFlow",
+      "weight": 0.25,
+      "tag_jaccard": 0.25,
+      "shared_weight": 3,
+      "shared_tags": "flow_matching",
+      "shared_core_tags": "flow_matching",
+      "reason": "Flow matching",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.11217",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag682",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIGpp_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBalFlow_Architecture_Figure2.webp"
+    },
+    {
+      "source": "scBIG++",
+      "target": "scDFM",
+      "weight": 0.25,
+      "tag_jaccard": 0.25,
+      "shared_weight": 3,
+      "shared_tags": "flow_matching",
+      "shared_core_tags": "flow_matching",
+      "reason": "Flow matching",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.11217",
+      "target_paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/75f029a1289a47aa99c86588239f0c12-Abstract-Conference.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scBIGpp_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDFM_Figure1.png"
     },
     {
       "source": "DRSPRING",
@@ -6446,6 +7510,36 @@
     },
     {
       "source": "CPA",
+      "target": "OCCAM",
+      "weight": 0.2,
+      "tag_jaccard": 0.2,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.embopress.org/doi/full/10.15252/msb.202211517",
+      "target_paper": "https://arxiv.org/abs/2611.21959",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CPA_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png"
+    },
+    {
+      "source": "CPA",
+      "target": "scDisentangle",
+      "weight": 0.2,
+      "tag_jaccard": 0.2,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.embopress.org/doi/full/10.15252/msb.202211517",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CPA_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "CPA",
       "target": "scPreGAN",
       "weight": 0.2,
       "tag_jaccard": 0.2,
@@ -6457,7 +7551,7 @@
       "source_paper": "https://www.embopress.org/doi/full/10.15252/msb.202211517",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CPA_Figure1.jpg",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "CausalGRN",
@@ -6473,6 +7567,21 @@
       "target_paper": "https://www.cell.com/cell/fulltext/S0092-8674(26)00457-5",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CausalGRN_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/RegVelo_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "scLDM",
+      "weight": 0.166667,
+      "tag_jaccard": 0.166667,
+      "shared_weight": 3,
+      "shared_tags": "attention;autoencoder;diffusion_family",
+      "shared_core_tags": "attention;autoencoder;diffusion_family",
+      "reason": "Attention module; Autoencoder; Generative diffusion family",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag727",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp"
     },
     {
       "source": "CPA",
@@ -6596,6 +7705,36 @@
     },
     {
       "source": "MultiCPA",
+      "target": "OCCAM",
+      "weight": 0.166667,
+      "tag_jaccard": 0.166667,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://icml-compbio.github.io/2022/papers/WCBICML2022_paper_50.pdf",
+      "target_paper": "https://arxiv.org/abs/2611.21959",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiCPA_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png"
+    },
+    {
+      "source": "MultiCPA",
+      "target": "scDisentangle",
+      "weight": 0.166667,
+      "tag_jaccard": 0.166667,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://icml-compbio.github.io/2022/papers/WCBICML2022_paper_50.pdf",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiCPA_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "MultiCPA",
       "target": "scPreGAN",
       "weight": 0.166667,
       "tag_jaccard": 0.166667,
@@ -6607,7 +7746,22 @@
       "source_paper": "https://icml-compbio.github.io/2022/papers/WCBICML2022_paper_50.pdf",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiCPA_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "chemCPA",
+      "weight": 0.166667,
+      "tag_jaccard": 0.166667,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract-Conference.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/chemCPA_Figure1.png"
     },
     {
       "source": "PRESAGE",
@@ -6761,6 +7915,21 @@
     },
     {
       "source": "chemCPA",
+      "target": "scDisentangle",
+      "weight": 0.166667,
+      "tag_jaccard": 0.166667,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract-Conference.html",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/chemCPA_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "chemCPA",
       "target": "scPreGAN",
       "weight": 0.166667,
       "tag_jaccard": 0.166667,
@@ -6772,7 +7941,7 @@
       "source_paper": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract-Conference.html",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/chemCPA_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "CPA",
@@ -6970,6 +8139,36 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png"
     },
     {
+      "source": "OCCAM",
+      "target": "scDisentangle",
+      "weight": 0.142857,
+      "tag_jaccard": 0.142857,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "scPreGAN",
+      "weight": 0.142857,
+      "tag_jaccard": 0.142857,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
       "source": "chemCPA",
       "target": "contrastiveVI",
       "weight": 0.142857,
@@ -7028,6 +8227,21 @@
       "target_paper": "https://www.nature.com/articles/s41592-019-0494-8",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/chemCPA_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png"
+    },
+    {
+      "source": "scDisentangle",
+      "target": "scPreGAN",
+      "weight": 0.142857,
+      "tag_jaccard": 0.142857,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "CPA",
@@ -7091,6 +8305,36 @@
     },
     {
       "source": "Cradle-VAE",
+      "target": "OCCAM",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33695",
+      "target_paper": "https://arxiv.org/abs/2611.21959",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Cradle-VAE_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png"
+    },
+    {
+      "source": "Cradle-VAE",
+      "target": "scDisentangle",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33695",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Cradle-VAE_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "Cradle-VAE",
       "target": "scPreGAN",
       "weight": 0.125,
       "tag_jaccard": 0.125,
@@ -7102,7 +8346,37 @@
       "source_paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33695",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Cradle-VAE_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "IMPA",
+      "target": "OCCAM",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.nature.com/articles/s41467-024-55707-8",
+      "target_paper": "https://arxiv.org/abs/2611.21959",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/IMPA_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png"
+    },
+    {
+      "source": "IMPA",
+      "target": "scDisentangle",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.nature.com/articles/s41467-024-55707-8",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/IMPA_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
     },
     {
       "source": "MultiCPA",
@@ -7208,6 +8482,81 @@
       "target_paper": "https://doi.org/10.1093/bioinformatics/btag307",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PertAdapt_Figure1.jpg"
+    },
+    {
+      "source": "OCCAM",
+      "target": "contrastiveVI",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://www.nature.com/articles/s41592-023-01955-3",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/contrastiveVI_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "ontoVAE",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://academic.oup.com/bioinformatics/article/39/6/btad387/7199588",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/ontoVAE_Figure1.jpg"
+    },
+    {
+      "source": "OCCAM",
+      "target": "sVAE",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://proceedings.mlr.press/v213/lopez23a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/sVAE_Figure1.png"
+    },
+    {
+      "source": "PRESAGE",
+      "target": "scDEBART",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://doi.org/10.1101/2025.06.03.657653",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PRESAGE_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
+      "source": "PertAdapt",
+      "target": "scDEBART",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://doi.org/10.1093/bioinformatics/btag307",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PertAdapt_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
     },
     {
       "source": "SC-VAE",
@@ -7286,6 +8635,21 @@
     },
     {
       "source": "contrastiveVI",
+      "target": "scDisentangle",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.nature.com/articles/s41592-023-01955-3",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/contrastiveVI_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "contrastiveVI",
       "target": "scPreGAN",
       "weight": 0.125,
       "tag_jaccard": 0.125,
@@ -7297,7 +8661,22 @@
       "source_paper": "https://www.nature.com/articles/s41592-023-01955-3",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/contrastiveVI_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "ontoVAE",
+      "target": "scDisentangle",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://academic.oup.com/bioinformatics/article/39/6/btad387/7199588",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/ontoVAE_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
     },
     {
       "source": "ontoVAE",
@@ -7312,7 +8691,22 @@
       "source_paper": "https://academic.oup.com/bioinformatics/article/39/6/btad387/7199588",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/ontoVAE_Figure1.jpg",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "sVAE",
+      "target": "scDisentangle",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.mlr.press/v213/lopez23a.html",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/sVAE_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
     },
     {
       "source": "sVAE",
@@ -7327,7 +8721,22 @@
       "source_paper": "https://proceedings.mlr.press/v213/lopez23a.html",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/sVAE_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "scDisentangle",
+      "target": "scGen",
+      "weight": 0.125,
+      "tag_jaccard": 0.125,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "target_paper": "https://www.nature.com/articles/s41592-019-0494-8",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png"
     },
     {
       "source": "scGen",
@@ -7342,7 +8751,37 @@
       "source_paper": "https://www.nature.com/articles/s41592-019-0494-8",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "CellCap",
+      "weight": 0.117647,
+      "tag_jaccard": 0.117647,
+      "shared_weight": 2,
+      "shared_tags": "attention;autoencoder",
+      "shared_core_tags": "attention;autoencoder",
+      "reason": "Attention module; Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1016/j.cels.2025.101245",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellCap_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "MultiPert",
+      "weight": 0.117647,
+      "tag_jaccard": 0.117647,
+      "shared_weight": 2,
+      "shared_tags": "attention;autoencoder",
+      "shared_core_tags": "attention;autoencoder",
+      "reason": "Attention module; Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1371/journal.pcbi.1014054",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png"
     },
     {
       "source": "CONCERT",
@@ -7495,6 +8934,36 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/IMPA_Figure1.png"
     },
     {
+      "source": "CytoWave",
+      "target": "PRESAGE",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://doi.org/10.1101/2025.06.03.657653",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PRESAGE_Figure1.png"
+    },
+    {
+      "source": "CytoWave",
+      "target": "PertAdapt",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag307",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PertAdapt_Figure1.jpg"
+    },
+    {
       "source": "IMPA",
       "target": "contrastiveVI",
       "weight": 0.111111,
@@ -7568,6 +9037,81 @@
       "target_paper": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract-Conference.html",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/chemCPA_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "SAMS-VAE",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/0001ca33ba34ce0351e4612b744b3936-Abstract-Conference.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/SAMS-VAE_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "SC-VAE",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://proceedings.mlr.press/v240/tu24a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/SC-VAE_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "TranSiGen",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://www.nature.com/articles/s41467-024-49620-3",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/TranSiGen_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "scDisInFact",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://www.nature.com/articles/s41467-024-45227-w",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisInFact_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "scLAMBDA",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://doi.org/10.1101/2024.12.04.626878",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLAMBDA_Figure1.jpg"
     },
     {
       "source": "PRESAGE",
@@ -7661,6 +9205,21 @@
     },
     {
       "source": "SAMS-VAE",
+      "target": "scDisentangle",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/0001ca33ba34ce0351e4612b744b3936-Abstract-Conference.html",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/SAMS-VAE_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "SAMS-VAE",
       "target": "scPreGAN",
       "weight": 0.111111,
       "tag_jaccard": 0.111111,
@@ -7672,7 +9231,22 @@
       "source_paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/0001ca33ba34ce0351e4612b744b3936-Abstract-Conference.html",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/SAMS-VAE_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "SC-VAE",
+      "target": "scDisentangle",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://proceedings.mlr.press/v240/tu24a.html",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/SC-VAE_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
     },
     {
       "source": "SC-VAE",
@@ -7687,7 +9261,22 @@
       "source_paper": "https://proceedings.mlr.press/v240/tu24a.html",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/SC-VAE_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "TranSiGen",
+      "target": "scDisentangle",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.nature.com/articles/s41467-024-49620-3",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/TranSiGen_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
     },
     {
       "source": "TranSiGen",
@@ -7702,7 +9291,22 @@
       "source_paper": "https://www.nature.com/articles/s41467-024-49620-3",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/TranSiGen_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "scDisInFact",
+      "target": "scDisentangle",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.nature.com/articles/s41467-024-45227-w",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisInFact_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
     },
     {
       "source": "scDisInFact",
@@ -7717,7 +9321,37 @@
       "source_paper": "https://www.nature.com/articles/s41467-024-45227-w",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisInFact_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "scDisentangle",
+      "target": "scLAMBDA",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "target_paper": "https://doi.org/10.1101/2024.12.04.626878",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLAMBDA_Figure1.jpg"
+    },
+    {
+      "source": "scDisentangle",
+      "target": "scVIDR",
+      "weight": 0.111111,
+      "tag_jaccard": 0.111111,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "target_paper": "https://www.cell.com/patterns/pdf/S2666-3899(23)00186-1.pdf",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scVIDR_Figure1.jpg"
     },
     {
       "source": "scLAMBDA",
@@ -7732,7 +9366,7 @@
       "source_paper": "https://doi.org/10.1101/2024.12.04.626878",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLAMBDA_Figure1.jpg",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "scPreGAN",
@@ -7746,8 +9380,23 @@
       "edge_type": "shared_backbone",
       "source_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "target_paper": "https://www.cell.com/patterns/pdf/S2666-3899(23)00186-1.pdf",
-      "source_figure": "",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scVIDR_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "PerturbLDM",
+      "weight": 0.105263,
+      "tag_jaccard": 0.105263,
+      "shared_weight": 2,
+      "shared_tags": "autoencoder;diffusion_family",
+      "shared_core_tags": "autoencoder;diffusion_family",
+      "reason": "Autoencoder; Generative diffusion family",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.64898/2026.08.07.743610",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PerturbLDM_Figure1.png"
     },
     {
       "source": "CONCERT",
@@ -7826,6 +9475,36 @@
     },
     {
       "source": "CellCap",
+      "target": "OCCAM",
+      "weight": 0.1,
+      "tag_jaccard": 0.1,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.1016/j.cels.2025.101245",
+      "target_paper": "https://arxiv.org/abs/2611.21959",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellCap_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png"
+    },
+    {
+      "source": "CellCap",
+      "target": "scDisentangle",
+      "weight": 0.1,
+      "tag_jaccard": 0.1,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.1016/j.cels.2025.101245",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellCap_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "CellCap",
       "target": "scPreGAN",
       "weight": 0.1,
       "tag_jaccard": 0.1,
@@ -7837,7 +9516,7 @@
       "source_paper": "https://doi.org/10.1016/j.cels.2025.101245",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellCap_Figure1.jpg",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "IMPA",
@@ -7946,6 +9625,36 @@
     },
     {
       "source": "MultiPert",
+      "target": "OCCAM",
+      "weight": 0.1,
+      "tag_jaccard": 0.1,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.1371/journal.pcbi.1014054",
+      "target_paper": "https://arxiv.org/abs/2611.21959",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png"
+    },
+    {
+      "source": "MultiPert",
+      "target": "scDisentangle",
+      "weight": 0.1,
+      "tag_jaccard": 0.1,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.1371/journal.pcbi.1014054",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "MultiPert",
       "target": "scPreGAN",
       "weight": 0.1,
       "tag_jaccard": 0.1,
@@ -7957,7 +9666,7 @@
       "source_paper": "https://doi.org/10.1371/journal.pcbi.1014054",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "PRESAGE",
@@ -8036,6 +9745,36 @@
     },
     {
       "source": "CONCERT",
+      "target": "OCCAM",
+      "weight": 0.090909,
+      "tag_jaccard": 0.090909,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.biorxiv.org/content/10.1101/2025.11.08.686890v2.abstract",
+      "target_paper": "https://arxiv.org/abs/2611.21959",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CONCERT_Architecture_Figure2.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png"
+    },
+    {
+      "source": "CONCERT",
+      "target": "scDisentangle",
+      "weight": 0.090909,
+      "tag_jaccard": 0.090909,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.biorxiv.org/content/10.1101/2025.11.08.686890v2.abstract",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CONCERT_Architecture_Figure2.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "CONCERT",
       "target": "scPreGAN",
       "weight": 0.090909,
       "tag_jaccard": 0.090909,
@@ -8047,7 +9786,7 @@
       "source_paper": "https://www.biorxiv.org/content/10.1101/2025.11.08.686890v2.abstract",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CONCERT_Architecture_Figure2.jpg",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "CellCap",
@@ -8170,6 +9909,21 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png"
     },
     {
+      "source": "CellFlow",
+      "target": "scDEBART",
+      "weight": 0.090909,
+      "tag_jaccard": 0.090909,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://www.biorxiv.org/content/10.1101/2025.04.11.648220v1",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellFlow_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
+    },
+    {
       "source": "IMPA",
       "target": "MultiPert",
       "weight": 0.090909,
@@ -8305,6 +10059,21 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPert_Figure1.png"
     },
     {
+      "source": "OCCAM",
+      "target": "scDRP",
+      "weight": 0.090909,
+      "tag_jaccard": 0.090909,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://doi.org/10.1093/bib/bbag482",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDRP_Figure1.webp"
+    },
+    {
       "source": "PerturbLDM",
       "target": "chemCPA",
       "weight": 0.090909,
@@ -8351,6 +10120,21 @@
     },
     {
       "source": "scDRP",
+      "target": "scDisentangle",
+      "weight": 0.090909,
+      "tag_jaccard": 0.090909,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.1093/bib/bbag482",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDRP_Figure1.webp",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "scDRP",
       "target": "scPreGAN",
       "weight": 0.090909,
       "tag_jaccard": 0.090909,
@@ -8362,7 +10146,7 @@
       "source_paper": "https://doi.org/10.1093/bib/bbag482",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDRP_Figure1.webp",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
     },
     {
       "source": "CONCERT",
@@ -8396,6 +10180,21 @@
     },
     {
       "source": "CellFlow",
+      "target": "CytoWave",
+      "weight": 0.083333,
+      "tag_jaccard": 0.083333,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://www.biorxiv.org/content/10.1101/2025.04.11.648220v1",
+      "target_paper": "https://arxiv.org/abs/2611.02311",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellFlow_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png"
+    },
+    {
+      "source": "CellFlow",
       "target": "PopPert",
       "weight": 0.083333,
       "tag_jaccard": 0.083333,
@@ -8425,6 +10224,66 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDRP_Figure1.webp"
     },
     {
+      "source": "OCCAM",
+      "target": "PerturbLDM",
+      "weight": 0.083333,
+      "tag_jaccard": 0.083333,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://doi.org/10.64898/2026.08.07.743610",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PerturbLDM_Figure1.png"
+    },
+    {
+      "source": "OCCAM",
+      "target": "RegVelo",
+      "weight": 0.083333,
+      "tag_jaccard": 0.083333,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://www.cell.com/cell/fulltext/S0092-8674(26)00457-5",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/RegVelo_Figure1.jpg"
+    },
+    {
+      "source": "OCCAM",
+      "target": "scLDM",
+      "weight": 0.083333,
+      "tag_jaccard": 0.083333,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag727",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp"
+    },
+    {
+      "source": "PerturbLDM",
+      "target": "scDisentangle",
+      "weight": 0.083333,
+      "tag_jaccard": 0.083333,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.64898/2026.08.07.743610",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PerturbLDM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
       "source": "PerturbLDM",
       "target": "scPreGAN",
       "weight": 0.083333,
@@ -8437,7 +10296,22 @@
       "source_paper": "https://doi.org/10.64898/2026.08.07.743610",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PerturbLDM_Figure1.png",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "RegVelo",
+      "target": "scDisentangle",
+      "weight": 0.083333,
+      "tag_jaccard": 0.083333,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://www.cell.com/cell/fulltext/S0092-8674(26)00457-5",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/RegVelo_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
     },
     {
       "source": "RegVelo",
@@ -8452,7 +10326,22 @@
       "source_paper": "https://www.cell.com/cell/fulltext/S0092-8674(26)00457-5",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/RegVelo_Figure1.jpg",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "scDisentangle",
+      "target": "scLDM",
+      "weight": 0.083333,
+      "tag_jaccard": 0.083333,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag727",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp"
     },
     {
       "source": "scLDM",
@@ -8467,7 +10356,67 @@
       "source_paper": "https://doi.org/10.1093/bioinformatics/btag727",
       "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp",
-      "target_figure": ""
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "CPA",
+      "weight": 0.076923,
+      "tag_jaccard": 0.076923,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.embopress.org/doi/full/10.15252/msb.202211517",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CPA_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "PRESAGE",
+      "weight": 0.076923,
+      "tag_jaccard": 0.076923,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1101/2025.06.03.657653",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PRESAGE_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "PertAdapt",
+      "weight": 0.076923,
+      "tag_jaccard": 0.076923,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag307",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PertAdapt_Figure1.jpg"
+    },
+    {
+      "source": "CellCap",
+      "target": "scDEBART",
+      "weight": 0.076923,
+      "tag_jaccard": 0.076923,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://doi.org/10.1016/j.cels.2025.101245",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellCap_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
     },
     {
       "source": "CellFlow",
@@ -8558,6 +10507,21 @@
       "target_paper": "https://doi.org/10.1038/s41551-025-01423-7",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiCPA_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/UNAGI_Figure1.png"
+    },
+    {
+      "source": "MultiPert",
+      "target": "scDEBART",
+      "weight": 0.076923,
+      "tag_jaccard": 0.076923,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://doi.org/10.1371/journal.pcbi.1014054",
+      "target_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png"
     },
     {
       "source": "PerturbDiff",
@@ -8695,6 +10659,51 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPert_Figure1.png"
     },
     {
+      "source": "Bison",
+      "target": "MultiCPA",
+      "weight": 0.071429,
+      "tag_jaccard": 0.071429,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://icml-compbio.github.io/2022/papers/WCBICML2022_paper_50.pdf",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiCPA_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "chemCPA",
+      "weight": 0.071429,
+      "tag_jaccard": 0.071429,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract-Conference.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/chemCPA_Figure1.png"
+    },
+    {
+      "source": "CellCap",
+      "target": "CytoWave",
+      "weight": 0.071429,
+      "tag_jaccard": 0.071429,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://doi.org/10.1016/j.cels.2025.101245",
+      "target_paper": "https://arxiv.org/abs/2611.02311",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellCap_Figure1.jpg",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png"
+    },
+    {
       "source": "CellCap",
       "target": "PopPert",
       "weight": 0.071429,
@@ -8740,6 +10749,21 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDFM_Figure1.png"
     },
     {
+      "source": "CytoWave",
+      "target": "MultiPert",
+      "weight": 0.071429,
+      "tag_jaccard": 0.071429,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://doi.org/10.1371/journal.pcbi.1014054",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png"
+    },
+    {
       "source": "MultiPert",
       "target": "PopPert",
       "weight": 0.071429,
@@ -8785,6 +10809,81 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDFM_Figure1.png"
     },
     {
+      "source": "OCCAM",
+      "target": "UNAGI",
+      "weight": 0.071429,
+      "tag_jaccard": 0.071429,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2611.21959",
+      "target_paper": "https://doi.org/10.1038/s41551-025-01423-7",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/UNAGI_Figure1.png"
+    },
+    {
+      "source": "UNAGI",
+      "target": "scDisentangle",
+      "weight": 0.071429,
+      "tag_jaccard": 0.071429,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://doi.org/10.1038/s41551-025-01423-7",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/UNAGI_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "OCCAM",
+      "weight": 0.066667,
+      "tag_jaccard": 0.066667,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://arxiv.org/abs/2611.21959",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/OCCAM_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "scDisentangle",
+      "weight": 0.066667,
+      "tag_jaccard": 0.066667,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.64898/2026.11.04.764292",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisentangle_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "scPreGAN",
+      "weight": 0.066667,
+      "tag_jaccard": 0.066667,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://academic.oup.com/bioinformatics/article/38/13/3377/6593485",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scPreGAN_Figure1.png"
+    },
+    {
       "source": "CellCap",
       "target": "X-Cell",
       "weight": 0.066667,
@@ -8813,6 +10912,186 @@
       "target_paper": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807v1.abstract",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/MultiPert_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/X-Cell_Figure1.png"
+    },
+    {
+      "source": "scDEBART",
+      "target": "scLDM",
+      "weight": 0.066667,
+      "tag_jaccard": 0.066667,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://proceedings.mlr.press/v306/sung26a.html",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag727",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDEBART_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp"
+    },
+    {
+      "source": "Bison",
+      "target": "CellFlow",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.biorxiv.org/content/10.1101/2025.04.11.648220v1",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CellFlow_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "Cradle-VAE",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33695",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Cradle-VAE_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "IMPA",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.nature.com/articles/s41467-024-55707-8",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/IMPA_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "PerturbDiff",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "diffusion_family",
+      "shared_core_tags": "diffusion_family",
+      "reason": "Generative diffusion family",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://proceedings.mlr.press/v306/yuan26d.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PerturbDiff_Architecture_Figure2.png"
+    },
+    {
+      "source": "Bison",
+      "target": "Squidiff",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "diffusion_family",
+      "shared_core_tags": "diffusion_family",
+      "reason": "Generative diffusion family",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.nature.com/articles/s41592-025-02877-y",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Squidiff_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "contrastiveVI",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.nature.com/articles/s41592-023-01955-3",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/contrastiveVI_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "ontoVAE",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://academic.oup.com/bioinformatics/article/39/6/btad387/7199588",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/ontoVAE_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "sVAE",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://proceedings.mlr.press/v213/lopez23a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/sVAE_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "scDiff",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "diffusion_family",
+      "shared_core_tags": "diffusion_family",
+      "reason": "Generative diffusion family",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.biorxiv.org/content/10.1101/2023.10.13.562243v1.abstract",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDiff_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "scGen",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.nature.com/articles/s41592-019-0494-8",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scGen_Figure1.png"
+    },
+    {
+      "source": "CytoWave",
+      "target": "scLDM",
+      "weight": 0.0625,
+      "tag_jaccard": 0.0625,
+      "shared_weight": 1,
+      "shared_tags": "attention",
+      "shared_core_tags": "attention",
+      "reason": "Attention module",
+      "edge_type": "shared_module_only",
+      "source_paper": "https://arxiv.org/abs/2611.02311",
+      "target_paper": "https://doi.org/10.1093/bioinformatics/btag727",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CytoWave_Figure1.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp"
     },
     {
       "source": "PopPert",
@@ -8860,6 +11139,96 @@
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLDM_Figure1.webp"
     },
     {
+      "source": "Bison",
+      "target": "SAMS-VAE",
+      "weight": 0.058824,
+      "tag_jaccard": 0.058824,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/0001ca33ba34ce0351e4612b744b3936-Abstract-Conference.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/SAMS-VAE_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "SC-VAE",
+      "weight": 0.058824,
+      "tag_jaccard": 0.058824,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://proceedings.mlr.press/v240/tu24a.html",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/SC-VAE_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "TranSiGen",
+      "weight": 0.058824,
+      "tag_jaccard": 0.058824,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.nature.com/articles/s41467-024-49620-3",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/TranSiGen_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "scDisInFact",
+      "weight": 0.058824,
+      "tag_jaccard": 0.058824,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.nature.com/articles/s41467-024-45227-w",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDisInFact_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "scLAMBDA",
+      "weight": 0.058824,
+      "tag_jaccard": 0.058824,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1101/2024.12.04.626878",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scLAMBDA_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "scVIDR",
+      "weight": 0.058824,
+      "tag_jaccard": 0.058824,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.cell.com/patterns/pdf/S2666-3899(23)00186-1.pdf",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scVIDR_Figure1.jpg"
+    },
+    {
       "source": "PerturbLDM",
       "target": "X-Cell",
       "weight": 0.058824,
@@ -8873,6 +11242,66 @@
       "target_paper": "https://www.biorxiv.org/content/10.64898/2026.03.18.712807v1.abstract",
       "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/PerturbLDM_Figure1.png",
       "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/X-Cell_Figure1.png"
+    },
+    {
+      "source": "Bison",
+      "target": "CONCERT",
+      "weight": 0.052632,
+      "tag_jaccard": 0.052632,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.biorxiv.org/content/10.1101/2025.11.08.686890v2.abstract",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/CONCERT_Architecture_Figure2.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "scDRP",
+      "weight": 0.052632,
+      "tag_jaccard": 0.052632,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1093/bib/bbag482",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/scDRP_Figure1.webp"
+    },
+    {
+      "source": "Bison",
+      "target": "RegVelo",
+      "weight": 0.05,
+      "tag_jaccard": 0.05,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://www.cell.com/cell/fulltext/S0092-8674(26)00457-5",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/RegVelo_Figure1.jpg"
+    },
+    {
+      "source": "Bison",
+      "target": "UNAGI",
+      "weight": 0.045455,
+      "tag_jaccard": 0.045455,
+      "shared_weight": 1,
+      "shared_tags": "autoencoder",
+      "shared_core_tags": "autoencoder",
+      "reason": "Autoencoder",
+      "edge_type": "shared_backbone",
+      "source_paper": "https://arxiv.org/abs/2609.32467",
+      "target_paper": "https://doi.org/10.1038/s41551-025-01423-7",
+      "source_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/Bison_Architecture_Figure4.png",
+      "target_figure": "https://github.com/xianglin226/Benchmarking-Single-Cell-Perturbation/blob/master/model_figures/UNAGI_Figure1.png"
     }
   ]
 }

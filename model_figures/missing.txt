@@ -1,17 +1,13 @@
-未获取到 Figure 1 的模型（2026-11-03）
-
-DTD
-https://dl.acm.org/doi/abs/10.1145/3308558.3313476
-截至本次收集，出版商/论文网站限制下载；未获得可核验的公开图像文件。
-
-scPreGAN
-https://academic.oup.com/bioinformatics/article/38/13/3377/6593485
-截至本次收集，出版商/论文网站限制下载；未获得可核验的公开图像文件。
+未获取到 Figure 1 的模型（更新于 2026-12-23）
 
 scAgents
 https://openreview.net/forum?id=HGJQvwGtfJ
-截至本次收集，出版商/论文网站限制下载；未获得可核验的公开图像文件。
+OpenReview 对 PDF 访问要求人工浏览器验证，自动化流程无法完成；需人工下载 PDF 后再裁剪。
 
 CSTATE
 https://doi.org/10.1145/3807503.3819991
-截至本次收集，出版商/论文网站限制下载；未获得可核验的公开图像文件。
+已核对 ACM 开放获取全文：3 张图均为结果图（PBMC/Tahoe 性能、细胞因子–模块矩阵），无方法结构图。
+
+Zo-1
+https://arxiv.org/abs/2612.04139
+Figure 1 为结果 PCA 图，非方法结构图，未收录。

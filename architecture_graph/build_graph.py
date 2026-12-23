@@ -10,6 +10,8 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
+import datetime
+CREATED_ON=os.environ.get('GRAPH_DATE',datetime.date.today().isoformat())
 
 BACKBONES={
  'vae':('VAE',3), 'autoencoder':('Autoencoder',1),
@@ -22,10 +24,12 @@ BACKBONES={
  'regulatory_network':('Explicit regulatory-network model',2),
  'factorization':('Low-rank matrix / tensor method',2), 'llm_agent':('LLM agent',3),
  'cnn':('Convolutional neural network',3),'causal_sde':('Causal stochastic dynamics',3),
- 'gaussian_copula':('Gaussian copula',3), 'attention':('Attention module',1),
+ 'gaussian_copula':('Gaussian copula',3),
+ 'kernel_transfer':('Kernel-based response transfer',3), 'attention':('Attention module',1),
  'compositional_latent':('Additive compositional latent structure',1),
 }
 MODULES={'attention','compositional_latent'}
+PARENTS={'vae':'autoencoder','transformer':'attention','denoising_diffusion':'diffusion_family','masked_diffusion':'diffusion_family'}
 GROUPS=[('latent','Autoencoder / latent models','#197c85'),('diffusion','Diffusion / flow models','#8364bc'),('graph','Graph neural networks','#448849'),('transformer','Transformer / attention','#cc7924'),('statistical','Statistical / mechanistic','#4d76ad'),('other','Other models / frameworks','#9d6172')]
 COLORS={g:c for g,_,c in GROUPS}
 LABELS={g:l for g,l,_ in GROUPS}
@@ -51,16 +55,28 @@ NOTES={
  'scDFM':'Flow matching with a differential Transformer backbone (source paper, Fig. 1).',
  'scBalFlow':'Staged flow matching with Transformer generation (source architecture Fig. 2).',
  'X-Cell':'Masked/remasking diffusion LM with a scGPT-initialized attention backbone; kept distinct from continuous denoising diffusion.',
+ 'Bison':'FSQ encoder/decoder over native gene panels plus two masked discrete-diffusion Transformers (paper Fig. 4).',
+ 'CytoWave':'Joint Transformer encoder, perturbation operator producing a latent shift, and query-based decoder (paper Fig. 1).',
+ 'GENESIS':'Covariate embeddings plus noise into an MLP trained with the energy score (paper Fig. 1a-b); no shared architecture family.',
+ 'OCCAM':'MLP encoder/decoder pretrained by denoising; FiLM-conditioned latent shift for perturbations (paper Fig. 1).',
+ 'PerturbScope':'LLM agents build drug knowledge capsules consumed by a prior-plus-residual predictor.',
+ 'RELAY':'Non-LLM kernel transfer of response contrasts anchored on gene means (paper Fig. 1a).',
+ 'scBIG':'Conditional flow matching with gene-relation clustering modules (ICML 2026 abstract and Fig. 1).',
+ 'scBIG++':'Set-GCAE module context and population-conditioned flow over full gene sets (paper Fig. 1a).',
+ 'scDEBART':'BART-style Transformer encoder-decoder pretrained on masked differential-expression profiles (paper Fig. 1).',
+ 'scDisentangle':'Base autoencoder (paper Fig. 1a) followed by sequential encoder-mapper pairs extracting observed and residual latent factors.',
+ 'Small-model zero-shot':'Kernel ridge, per-gene ridge and a small neural network; non-generative.',
+ 'Zo-1':'Kernel retrieval with a reduced-rank transfer operator; optional flow head is not annotated as flow matching.',
 }
 for r in raw['models']:
  name=r['name'];tags=set(annotations[name]);inherited=[]
- for child,parent in [('vae','autoencoder'),('transformer','attention'),('denoising_diffusion','diffusion_family'),('masked_diffusion','diffusion_family')]:
+ for child,parent in PARENTS.items():
   if child in tags and parent not in tags:tags.add(parent);inherited.append(parent)
  if tags & {'vae','autoencoder','disentangled_latent_generator','conditional_encoder_decoder'}:group='latent'
  elif tags & {'denoising_diffusion','masked_diffusion','flow_matching','normalizing_flow','causal_sde'}:group='diffusion'
  elif 'gnn' in tags:group='graph'
  elif tags & {'transformer','attention'}:group='transformer'
- elif tags & {'factorization','regulatory_network','structural_causal_model','causal_spatial_graph','gaussian_process','optimal_transport','glm','constrained_regression','effect_distribution_model','signature_enrichment'}:group='statistical'
+ elif tags & {'factorization','regulatory_network','structural_causal_model','causal_spatial_graph','gaussian_process','optimal_transport','glm','constrained_regression','effect_distribution_model','signature_enrichment','kernel_transfer'}:group='statistical'
  else:group='other'
  # Main display category for mixed systems, recorded explicitly rather than inferred by community detection.
  if name in ['PerturbLDM','scLDM']:group='diffusion'
@@ -78,13 +94,17 @@ for a,b in itertools.combinations(nodes,2):
  score=sum(weight(t) for t in shared)/sum(weight(t) for t in sa|sb)
  reason='; '.join(BACKBONES[t][0] for t in sorted(eligible))
  G.add_edge(a['id'],b['id'],weight=round(score,6),tag_jaccard=round(score,6),shared_weight=sum(weight(t) for t in shared),shared_tags=';'.join(sorted(shared)),shared_core_tags=';'.join(sorted(eligible)),reason=reason,edge_type=kind)
-assert G.number_of_nodes()==77
+assert G.number_of_nodes()==len(raw['models'])
 assert not G.has_edge('LCD','scDiff')
 assert not G.has_edge('PerturbNet','CellFlow')
 assert G.has_edge('scGen','scVIDR') and 'vae' in G['scGen']['scVIDR']['shared_tags']
 assert G.has_edge('CellFlow','scDFM') and 'flow_matching' in G['CellFlow']['scDFM']['shared_tags']
 assert G.has_edge('GEARS','PDGrapher') and 'gnn' in G['GEARS']['PDGrapher']['shared_tags']
 assert not G.has_edge('biolord','scGen')
+assert G.has_edge('Zo-1','RELAY') and 'kernel_transfer' in G['Zo-1']['RELAY']['shared_tags']
+assert G.has_edge('scBIG','CellFlow') and 'flow_matching' in G['scBIG']['CellFlow']['shared_tags']
+assert G.has_edge('PerturbScope','BioDiscoveryAgent')
+assert G.has_edge('Bison','X-Cell') and 'masked_diffusion' in G['Bison']['X-Cell']['shared_tags']
 assert not G.is_directed()
 for n in nodes:n['degree']=G.degree(n['id'])
 # Fixed seed, weighted spring layout, then deterministic packing of disconnected components.
@@ -134,10 +154,10 @@ edges.sort(key=lambda e:(-e['weight'],e['source'],e['target']))
 edgefields=['source','target','weight','tag_jaccard','shared_weight','edge_type','shared_core_tags','shared_tags','reason','source_paper','target_paper','source_figure','target_figure']
 dumpcsv('edge_list.csv',edgefields,edges)
 dumpcsv('edge_list_backbone.csv',edgefields,[e for e in edges if e['edge_type']=='shared_backbone'])
-meta={'created_on':'2026-11-04','input_commit':raw['input_commit'],'nodes':len(nodes),'edges':len(edges),'backbone_edges':sum(e['edge_type']=='shared_backbone' for e in edges),'module_only_edges':sum(e['edge_type']=='shared_module_only' for e in edges),'connected_components':len(components),'isolates':isolates,'scope':'77 methods in root README model tables; scFM and benchmark rows excluded','score':'Weighted Jaccard over curated architecture tags; family weights 3, autoencoder/diffusion parent 1, regulatory/factorization families 2, modules/details 1. Edges require at least one shared eligible family/module.','interpretation':'Annotation-derived structural similarity, not measured functional similarity, performance, inheritance, or publication chronology.'}
+meta={'created_on':CREATED_ON,'input_commit':raw['input_commit'],'nodes':len(nodes),'edges':len(edges),'backbone_edges':sum(e['edge_type']=='shared_backbone' for e in edges),'module_only_edges':sum(e['edge_type']=='shared_module_only' for e in edges),'connected_components':len(components),'isolates':isolates,'scope':f'{len(nodes)} methods in root README model tables; scFM and benchmark rows excluded','score':'Weighted Jaccard over curated architecture tags; family weights 3, autoencoder/diffusion parent 1, regulatory/factorization families 2, modules/details 1. Edges require at least one shared eligible family/module.','interpretation':'Annotation-derived structural similarity, not measured functional similarity, performance, inheritance, or publication chronology.'}
 (ROOT/'graph.json').write_text(json.dumps({'metadata':meta,'groups':[{'id':g,'label':l,'color':c} for g,l,c in GROUPS],'nodes':nodes,'edges':edges},ensure_ascii=False,indent=2))
-(ROOT/'taxonomy.json').write_text(json.dumps({'eligible_tags':{k:{'label':l,'weight':w,'level':'module' if k in MODULES else 'family'} for k,(l,w) in BACKBONES.items()},'parents':{'vae':'autoencoder','transformer':'attention','denoising_diffusion':'diffusion_family','masked_diffusion':'diffusion_family'},'detail_weight':1,'detail_tags':sorted(set(t for n in nodes for t in n['tags'])-set(BACKBONES))},ensure_ascii=False,indent=2))
-G.graph.update(created_on='2026-11-04',source_commit=raw['input_commit'],edge_definition=meta['score'])
+(ROOT/'taxonomy.json').write_text(json.dumps({'eligible_tags':{k:{'label':l,'weight':w,'level':'module' if k in MODULES else 'family'} for k,(l,w) in BACKBONES.items()},'parents':PARENTS,'detail_weight':1,'detail_tags':sorted(set(t for n in nodes for t in n['tags'])-set(BACKBONES))},ensure_ascii=False,indent=2))
+G.graph.update(created_on=CREATED_ON,source_commit=raw['input_commit'],edge_definition=meta['score'])
 nx.write_graphml(G,ROOT/'architecture.graphml')
 # Standard, editable scientific network figure.
 plt.rcParams.update({'font.family':'DejaVu Sans','svg.fonttype':'none','font.size':10})
@@ -152,7 +172,7 @@ for n in nodes:
 ax.axhline(.715,color='#dce1e5',linewidth=.8)
 ax.text(.015,.735,'Small components and methods without a matched architecture family',fontsize=11,color='#546675',va='top')
 fig.text(.04,.965,'Architecture similarity among perturbation methods',fontsize=23,fontweight='normal',color='#203647')
-fig.text(.04,.938,f"77 methods  ·  {len(edges)} shared-structure links  ·  source README {raw['input_commit'][:7]}",fontsize=12,color='#526676')
+fig.text(.04,.938,f"{len(nodes)} methods  ·  {len(edges)} shared-structure links  ·  source README {raw['input_commit'][:7]}",fontsize=12,color='#526676')
 handles=[Line2D([0],[0],marker='o',color='none',markerfacecolor=c,markersize=8,label=l) for _,l,c in GROUPS]
 fig.legend(handles=handles,loc='upper left',bbox_to_anchor=(.034,.922),ncol=3,frameon=False,fontsize=11)
 fig.text(.04,.035,'Edges encode shared annotated components. Thickness: weighted tag Jaccard. Dashed: shared modules only. Node color: display group.',fontsize=10,color='#526676')
