@@ -143,5 +143,6 @@ When this runs as a cloud scheduled task, nobody is there to answer questions:
 - No browser: skip route 5 (browser screenshot). Mark such models in `missing.txt` and list them in the PR as "figure needs manual download".
 - Network is normal here; a full checkout is fine. Use a venv outside the repo (e.g. `/tmp/venv`) and never commit it.
 - Work on a new branch `auto-update/<YYYY-MM-DD>`, commit, push, and open a PR against `master` with `gh pr create` (or the GitHub tools available). Never push to or merge into `master`.
+- No AI attribution anywhere: commit messages must not contain any `Co-Authored-By:` line, and PR titles/descriptions must not contain "Generated with Claude Code" or similar. Commit as the repo owner's configured identity only.
 - If no new item passes verification, do not open a PR; only report "no new items since <Last checked date>".
 - The PR description is the report: in Chinese, grouped as perturbation models / scFM / benchmarks / datasets / graph changes, plus anything unverified (missing code, missing figures, judgment calls).
