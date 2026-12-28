@@ -140,7 +140,7 @@ Then update the node and edge counts in `METHODS.txt` and the sentence "Explore 
 
 When this runs as a cloud scheduled task, nobody is there to answer questions:
 - Never stop to ask. Where the steps above say "ask the user", make the conservative choice and note it in the PR description.
-- No browser: skip route 5 (browser screenshot). Mark such models in `missing.txt` and list them in the PR as "figure needs manual download".
+- No browser: skip route 5 (browser screenshot). For every model whose figure could not be fetched but might be with a browser or local tools (paywalled, Cloudflare, ACM/OUP pages, bioRxiv blocked), add one line `Name<TAB>paper URL<TAB>reason` to `model_figures/needs_local_fetch.txt` (create it with a `#` header line) and list them in the PR. A local SessionStart hook on the owner's Mac reads this file from open `auto-update/*` PRs and fills them automatically; when filled, remove the line. Models that truly have no method figure go only in `missing.txt`, not here.
 - Network is normal here; a full checkout is fine. Use a venv outside the repo (e.g. `/tmp/venv`) and never commit it.
 - Work on a new branch `auto-update/<YYYY-MM-DD>`, commit, push, and open a PR against `master` with `gh pr create` (or the GitHub tools available). Never push to or merge into `master`.
 - No AI attribution anywhere: commit messages must not contain any `Co-Authored-By:` line, and PR titles/descriptions must not contain "Generated with Claude Code" or similar. Commit as the repo owner's configured identity only.
